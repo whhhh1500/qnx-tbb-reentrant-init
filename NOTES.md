@@ -18,3 +18,10 @@ https://github.com/qnx-ports/build-files/issues/344 (2026-11-15). On QNX 8.0 a p
 1. Get the QNX SDP 8.0 toolchain (myQNX account needs an interactive session) and verify on QNX 8.0 QEMU (x86_64) with the reporter's reproducer.
 2. Make a new public repo (contest rule: created during the submission period, not a fork) containing the patch, the QNX build-files recipe and the reproducer. Open a PR to qnx-ports/oneTBB and reference it on #344. Consider also opening one upstream to uxlfoundation/oneTBB, since glibc can hit this too via the shim scenario.
 3. Demo video under 3 minutes: hang vs fixed, on QNX QEMU.
+
+## 2026-12-02 08:3x UTC+8: upstream uxlfoundation/oneTBB master (3006bfc714, 2026-12-01) also affected
+- Stock upstream master built on Linux (gnu 14.2, Release): repro/run.sh => **RESULT: HANG (timeout, deadlock)**. The bug is not QNX-port-specific; upstream PR is justified.
+- reentrant-init.patch applies cleanly to master (6 hunks, offset 1 line). Rebased diff: reentrant-init-upstream-master.patch.
+- Patched master: repro => shim constructor returns, main OK, allocator=malloc, exit 0.
+- Upstream ctest on patched master: test_allocators, test_tbb_header, test_malloc_compliance => 3/3 passed.
+- repro/run.sh now takes TBB_INC env to point at another include dir.
