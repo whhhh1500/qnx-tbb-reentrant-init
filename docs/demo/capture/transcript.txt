@@ -1,0 +1,28 @@
+    0.0 $ qemu-system-x86_64 ... -kernel output/ifs.bin   # QNX 8.0 x86_64 image from mkqnximage, TCG (no KVM)
+   11.4 $ ssh root@qnx-target uname -a
+   11.7 QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+   14.1 $ # copied stock and patched builds to /data/tbb344
+   14.1 $ ./two_ctors      # stock oneTBB, timeout 20s
+   14.5 librepro2: constructor allocates through TBB
+   34.1 RESULT stock/two_ctors: HANG (no exit within 20s)
+   34.5 $ ./normal_path      # stock oneTBB, timeout 20s
+   34.8 allocator=scalable
+   34.8 RESULT stock/normal_path: exit 0
+   34.8 $ ./shim_main      # stock oneTBB, timeout 20s
+   35.1 shim: constructor inside dlopen, allocating through TBB
+   54.8 RESULT stock/shim_main: HANG (no exit within 20s)
+   55.2 $ ./two_ctors      # patched oneTBB, timeout 20s
+   55.5 librepro2: constructor allocates through TBB
+   55.5 librepro2: constructor done
+   55.5 librepro1: constructor allocates through TBB
+   55.5 librepro1: constructor done
+   55.5 main: reached (1 2)
+   55.5 RESULT patched/two_ctors: exit 0
+   55.5 $ ./normal_path      # patched oneTBB, timeout 20s
+   55.8 allocator=scalable
+   55.8 RESULT patched/normal_path: exit 0
+   55.8 $ ./shim_main      # patched oneTBB, timeout 20s
+   56.2 shim: constructor inside dlopen, allocating through TBB
+   56.2 shim: constructor allocation returned
+   56.2 main: OK, allocator=malloc
+   56.2 RESULT patched/shim_main: exit 0

@@ -1,0 +1,8 @@
+$ sh repro/run.sh b-stock/gnu_14.2_cxx11_64_release
+shim: constructor inside dlopen, allocating through TBB
+RESULT: HANG (timeout, deadlock)
+$ sh repro/run.sh b-fix/gnu_14.2_cxx11_64_release
+shim: constructor inside dlopen, allocating through TBB
+shim: constructor allocation returned
+main: OK, allocator=malloc
+RESULT: exit 0
