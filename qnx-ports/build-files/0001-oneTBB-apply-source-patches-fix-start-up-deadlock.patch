@@ -1,0 +1,210 @@
+From b8617dcdb71946005f9490bd763b103a8dc6595b Mon Sep 17 00:00:00 2001
+From: whhhh1500 <whhhh1500@users.noreply.github.com>
+Date: Thu, 3 Dec 2026 10:34:31 +0800
+Subject: [PATCH] oneTBB: apply source patches; fix start-up deadlock with
+ libtbbmalloc (#344)
+
+---
+ ports/oneTBB/README.md                        |  12 ++
+ ports/oneTBB/common.mk                        |  28 ++++-
+ .../0001-allocator-reentrant-safe-init.patch  | 118 ++++++++++++++++++
+ 3 files changed, 156 insertions(+), 2 deletions(-)
+ create mode 100644 ports/oneTBB/patches/0001-allocator-reentrant-safe-init.patch
+
+diff --git a/ports/oneTBB/README.md b/ports/oneTBB/README.md
+index 62e9dba..228fe24 100644
+--- a/ports/oneTBB/README.md
++++ b/ports/oneTBB/README.md
+@@ -46,6 +46,18 @@ source ~/qnx800/qnxsdp-env.sh
+ make -C build-files/ports/oneTBB JLEVEL=4 install
+ ```
+ 
++# Patches
++
++`make` applies every file in `patches/` to the oneTBB checkout before configuring
++(an already-applied patch is skipped, so repeated builds are fine). Pass
++`APPLY_PATCHES=FALSE` to build the checkout unchanged.
++
++- `0001-allocator-reentrant-safe-init.patch`: fixes the start-up hang reported in
++  [#344](https://github.com/qnx-ports/build-files/issues/344). When a library
++  constructor allocates through TBB while TBB is still `dlopen()`ing `libtbbmalloc`,
++  the nested request is served by the standard allocator instead of waiting on the
++  in-progress one-time initialization forever.
++
+ # How to run tests
+ 
+ Install test runtime dependencies to the target.
+diff --git a/ports/oneTBB/common.mk b/ports/oneTBB/common.mk
+index 3f3a190..9e600ce 100644
+--- a/ports/oneTBB/common.mk
++++ b/ports/oneTBB/common.mk
+@@ -32,7 +32,7 @@ GENERATE_PINFO_FILES ?= TRUE
+ 
+ #override 'all' target to bypass the default QNX build system
+ ALL_DEPENDENCIES = $(NAME)_all
+-.PHONY: $(NAME)_all install check clean
++.PHONY: $(NAME)_all $(NAME)_patch install check clean
+ 
+ CPPFLAGS += -D_QNX_SOURCE
+ 
+@@ -80,8 +80,32 @@ CMAKE_ARGS = -DCMAKE_TOOLCHAIN_FILE=$(PROJECT_ROOT)/qnx.nto.toolchain.cmake \
+ 
+ MAKE_ARGS ?= -j $(firstword $(JLEVEL) 1)
+ 
++#Source patches applied to $(QNX_PROJECT_ROOT) before configuring, in name order.
++#Each patch is applied at most once: an already-applied patch is detected and
++#skipped, a patch that neither applies nor is already applied stops the build.
++#Set APPLY_PATCHES=FALSE to build the checkout exactly as it is.
++#  0001-allocator-reentrant-safe-init.patch: fixes the start-up deadlock when
++#  a library constructor allocates through TBB while libtbbmalloc is being
++#  dlopen()ed (https://github.com/qnx-ports/build-files/issues/344).
++APPLY_PATCHES ?= TRUE
++PATCHES := $(sort $(wildcard $(PROJECT_ROOT)/patches/*.patch))
++
+ ifndef NO_TARGET_OVERRIDE
+-$(NAME)_all:
++$(NAME)_patch:
++ifeq ($(APPLY_PATCHES),TRUE)
++	@for p in $(PATCHES); do \
++		if patch -d $(QNX_PROJECT_ROOT) -p1 -R -s -f --dry-run -i $$p >/dev/null 2>&1; then \
++			echo "Patch already applied: $$(basename $$p)"; \
++		elif patch -d $(QNX_PROJECT_ROOT) -p1 -N -s -f --dry-run -i $$p >/dev/null 2>&1; then \
++			echo "Applying patch: $$(basename $$p)"; \
++			patch -d $(QNX_PROJECT_ROOT) -p1 -N -s -f -i $$p || exit 1; \
++		else \
++			echo "Patch does not apply to $(QNX_PROJECT_ROOT): $$p" >&2; exit 1; \
++		fi; \
++	done
++endif
++
++$(NAME)_all: $(NAME)_patch
+ 	@mkdir -p build
+ 	@cd build && cmake $(CMAKE_ARGS) $(QNX_PROJECT_ROOT)
+ 	@cd build && make VERBOSE=1 all $(MAKE_ARGS)
+diff --git a/ports/oneTBB/patches/0001-allocator-reentrant-safe-init.patch b/ports/oneTBB/patches/0001-allocator-reentrant-safe-init.patch
+new file mode 100644
+index 0000000..7d9d53c
+--- /dev/null
++++ b/ports/oneTBB/patches/0001-allocator-reentrant-safe-init.patch
+@@ -0,0 +1,118 @@
++From 4b5a1267390eade407606636d49b6b4188a88ab4 Mon Sep 17 00:00:00 2001
++From: whhhh1500 <whhhh1500@users.noreply.github.com>
++Date: Thu, 3 Dec 2026 10:32:39 +0800
++Subject: [PATCH] Make allocator initialization safe against same-thread
++ re-entry
++
++On QNX 8.0, dlopen() called from a library constructor runs other libraries'
++pending constructors. If one of them allocates through TBB while
++initialize_handler_pointers() is still inside std::call_once, the same thread
++re-enters the in-progress call_once and blocks forever (qnx-ports/build-files#344).
++
++Detect the same-thread re-entry with a thread_local flag, serve the nested
++request from the standard allocator, and make the outer initialization settle
++on the standard allocator as well so every block is freed by the allocator
++that produced it. Other threads still wait in std::call_once.
++---
++ src/tbb/allocator.cpp | 43 ++++++++++++++++++++++++++++++++++++++++---
++ 1 file changed, 40 insertions(+), 3 deletions(-)
++
++diff --git a/src/tbb/allocator.cpp b/src/tbb/allocator.cpp
++index 689c512..60fb797 100644
++--- a/src/tbb/allocator.cpp
+++++ b/src/tbb/allocator.cpp
++@@ -127,6 +127,8 @@ static const dynamic_link_descriptor MallocLinkTable[] = {
++ #error Unknown OS
++ #endif
++ 
+++static bool reentered_during_initialization = false; // written only by the initializing thread (see below)
+++
++ //! Initialize the allocation/free handler pointers.
++ /** Caller is responsible for ensuring this routine is called exactly once.
++     The routine attempts to dynamically link with the TBB memory allocator.
++@@ -134,6 +136,10 @@ static const dynamic_link_descriptor MallocLinkTable[] = {
++ void initialize_handler_pointers() {
++     __TBB_ASSERT(allocate_handler == &initialize_allocate_handler, nullptr);
++     bool success = dynamic_link(MALLOCLIB_NAME, MallocLinkTable, 4);
+++    if (success && reentered_during_initialization) {
+++        // Blocks were already handed out by the standard allocator during the nested call; keep using it.
+++        success = false;
+++    }
++     if(!success) {
++         // If unsuccessful, set the handlers to the default routines.
++         // This must be done now, and not before FillDynamicLinks runs, because if other
++@@ -152,8 +158,34 @@ void initialize_handler_pointers() {
++ }
++ 
++ static std::once_flag initialization_state;
+++
+++// Re-entrancy guard for the one-time initialization (qnx-ports/build-files#344).
+++// initialize_handler_pointers() calls dlopen("libtbbmalloc"). Some loaders (QNX 8.0) run constructors of other,
+++// not-yet-initialized libraries from inside that dlopen; if such a constructor allocates through TBB, the same thread
+++// re-enters std::call_once while it is still in progress and blocks forever. We detect that same-thread re-entry,
+++// serve the nested request from the standard allocator, and make the outer initialization settle on the standard
+++// allocator too, so every block is later freed by the allocator that produced it. Other threads still wait in
+++// std::call_once as before; only the initializing thread can observe initialization_in_progress == true.
+++static thread_local bool initialization_in_progress = false;
+++
+++static void initialize_handler_pointers_guarded() {
+++    initialization_in_progress = true;
+++    initialize_handler_pointers();
+++    initialization_in_progress = false;
+++}
+++
+++//! Returns false if called re-entrantly from inside the initialization on the same thread.
+++static bool initialize_cache_aligned_allocator_checked() {
+++    if (initialization_in_progress) {
+++        reentered_during_initialization = true;
+++        return false;
+++    }
+++    std::call_once(initialization_state, &initialize_handler_pointers_guarded);
+++    return true;
+++}
+++
++ void initialize_cache_aligned_allocator() {
++-    std::call_once(initialization_state, &initialize_handler_pointers);
+++    initialize_cache_aligned_allocator_checked();
++ }
++ 
++ //! Executed on very first call through allocate_handler
++@@ -166,14 +198,14 @@ void initialize_cache_aligned_allocator() {
++ 
++     Therefore, initialize_allocate_handler() is not called in the current library implementation. */
++ static void* initialize_allocate_handler(std::size_t size) {
++-    initialize_cache_aligned_allocator();
+++    if (!initialize_cache_aligned_allocator_checked()) return std::malloc(size);
++     __TBB_ASSERT(allocate_handler != &initialize_allocate_handler, nullptr);
++     return (*allocate_handler)(size);
++ }
++ 
++ //! Executed on very first call through cache_aligned_allocate_handler
++ static void* initialize_cache_aligned_allocate_handler(std::size_t bytes, std::size_t alignment) {
++-    initialize_cache_aligned_allocator();
+++    if (!initialize_cache_aligned_allocator_checked()) return std_cache_aligned_allocate(bytes, alignment);
++     __TBB_ASSERT(cache_aligned_allocate_handler != &initialize_cache_aligned_allocate_handler, nullptr);
++     return (*cache_aligned_allocate_handler)(bytes, alignment);
++ }
++@@ -206,6 +238,10 @@ void* __TBB_EXPORTED_FUNC cache_aligned_allocate(std::size_t size) {
++ }
++ 
++ void __TBB_EXPORTED_FUNC cache_aligned_deallocate(void* p) {
+++    if (!cache_aligned_deallocate_handler && initialization_in_progress) { // nested free during re-entrant init
+++        std_cache_aligned_deallocate(p);
+++        return;
+++    }
++     __TBB_ASSERT(cache_aligned_deallocate_handler, "Initialization has not been yet.");
++     (*cache_aligned_deallocate_handler)(p);
++ }
++@@ -265,6 +301,7 @@ void* __TBB_EXPORTED_FUNC allocate_memory(std::size_t size) {
++ 
++ void __TBB_EXPORTED_FUNC deallocate_memory(void* p) {
++     if (p) {
+++        if (!deallocate_handler && initialization_in_progress) { std::free(p); return; } // nested free during init
++         __TBB_ASSERT(deallocate_handler, "Initialization has not been yet.");
++         (*deallocate_handler)(p);
++     }
++-- 
++2.47.3
++
+-- 
+2.47.3
+

@@ -25,3 +25,19 @@ https://github.com/qnx-ports/build-files/issues/344 (2026-11-15). On QNX 8.0 a p
 - Patched master: repro => shim constructor returns, main OK, allocator=malloc, exit 0.
 - Upstream ctest on patched master: test_allocators, test_tbb_header, test_malloc_compliance => 3/3 passed.
 - repro/run.sh now takes TBB_INC env to point at another include dir.
+
+## 2026-12-02 23:3x UTC+8: QNX Software Center 2.0.4 installed
+- Installer: /home/box/qnx-setup-2.0.4-202501021438-linux.run (104701288 bytes). Makeself payload MD5 check OK (embedded 7b608ea1242f75cbd034b4af76c9f72a). Official listing size 99.85 MB.
+- Must run with `--nox11` (box has DISPLAY but no xterm; otherwise Makeself does `exec $XTERM -title ...` and fails with "exec: -title: not found").
+- Command: `bash /home/box/qnx-setup-2.0.4-202501021438-linux.run --nox11 --noprogress -- force-override disable-auto-start agree-to-license-terms /home/box/qnxinstall`
+- Installed to /home/box/qnxinstall/qnxsoftwarecenter ; CLI: /home/box/qnxinstall/qnxsoftwarecenter/qnxsoftwarecenter_clt ; user config /home/box/.qnx
+- License (serial recorded in the private ledger) already accepted and deployed in myQNX last hour; local `~/.qnx/license` is still empty until CLI sync.
+- Next: `qnxsoftwarecenter_clt -syncLicenseKeys -activateAll -myqnx.user=... -myqnx.password=...` then `-mirror` and `-cleanInstall -destination /home/box/qnx800 -installBaseline com.qnx.qnx800`. Password is only in vault id 7279423; not in the Dec 1 密钥台账.7z and not in ~/.secrets. Copy to ~/.secrets/myqnx.env and pack the 7z when vault is readable, then install SDP.
+
+## 2026-12-03 10:3x UTC+8: integration drafts and submission docs (no SDP yet)
+- Read qnx-ports/build-files ports/oneTBB (main 44f0371): CMake wrapper, no source patches; CI builds qnx-ports/oneTBB@qnx-v2022.3.0-rc1 (8249fbb). glib/cairo ports apply patches from common.mk with `patch -N`.
+- qnx-ports/: build-files format-patch (patches/0001 + common.mk `oneTBB_patch` step + README section; `git apply --check` OK on 44f0371), same fix as a qnx-ports/oneTBB commit. Patch step tested with stub QNX makefiles: apply / already-applied / APPLY_PATCHES=FALSE / conflict -> error.
+- src/allocator.cpp in the repo was identical to allocator.orig.cpp (patched copy only lived in the ignored oneTBB tree); now holds the patched file.
+- Re-ran today: qnx stock HANG, qnx patched exit 0 allocator=malloc, normal_path patched allocator=scalable, master stock HANG, master patched exit 0, ctest 3/3 passed. repro/two_ctors.cpp exits 0 on Linux with both builds (expected, glibc).
+- README.md, DEVPOST_STORY.md, VIDEO_SCRIPT.md, scripts/qemu_validate.sh (unverified) added.
+- Originality search (oneTBB / qnx-ports issues+PRs, forks, allocator.cpp history): no existing fix; nearest is oneTBB#797 (Windows DllMain LoadLibrary, open, unfixed).
