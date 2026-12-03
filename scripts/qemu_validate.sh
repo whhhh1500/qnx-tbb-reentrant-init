@@ -1,9 +1,7 @@
 #!/usr/bin/env bash
 # qemu_validate.sh - stock vs. patched oneTBB on a QNX 8.0 x86_64 QEMU target (qnx-ports/build-files#344).
 #
-# STATUS: UNVERIFIED. Written before a QNX SDP 8.0 installation was available to the author. Every command follows
-# the documented SDP 8.0 workflow (qnxsdp-env.sh, qcc/q++ -Vgcc_ntox86_64, build-files recursive make, mkqnximage),
-# but none of it has been run yet. Expect small fixes on the first real run, and update README.md with the results.
+# STATUS: run on QNX SDP 8.0 (8.0.0.00141) + mkqnximage x86_64 image under qemu-system-x86_64 (TCG); see logs/.
 #
 # What it does:
 #   1. Builds oneTBB (qnx-ports/oneTBB, branch qnx-v2022.3.0-rc1) twice with qnx-ports/build-files/ports/oneTBB:
@@ -21,7 +19,8 @@ set -euo pipefail
 REPO=$(cd "$(dirname "$0")/.." && pwd)
 WORK=$(mkdir -p "${1:-$REPO/qemu-work}" && cd "${1:-$REPO/qemu-work}" && pwd)
 QNX_SDP=${QNX_SDP:-$HOME/qnx800}
-SSH_KEY=${SSH_KEY:-$HOME/.ssh/id_ed25519}
+SSH_KEY=${SSH_KEY:-$HOME/.ssh/qnxvm_ed25519}
+SSH_PORT=${SSH_PORT:-2222}                # host port forwarded to the guest's sshd (QEMU user-mode networking)
 RUN_TIMEOUT=${RUN_TIMEOUT:-20}          # seconds before a run on the target counts as a hang
 JLEVEL=${JLEVEL:-4}
 ONETBB_REF=qnx-v2022.3.0-rc1             # the branch the build-files CI uses (8249fbb at the time of writing)
@@ -79,17 +78,30 @@ for v in stock patched; do
     $CXX -O1 -fPIC -shared -I"$INC" "$REPO/repro/shim.cpp" -L"$LIB" -ltbb -Wl,-soname,libtbbmalloc.so.2 -o "$OUT/shim/libtbbmalloc.so.2"
     $CXX -O1 -I"$INC" "$REPO/repro/main.cpp" -L"$LIB" -ltbb -o "$OUT/shim/shim_main"
     cp -P "$LIB"/libtbb.so* "$OUT/shim/"
+    # the stock QNX image ships none of oneTBB's C++ runtime dependencies (libgomp, libc++, libgcc_s): bring them along
+    for d in real shim; do
+        cp -L "$QNX_TARGET/$ARCH/lib/libgomp.so.1" "$QNX_TARGET/$ARCH/lib/libgcc_s.so.1" "$QNX_TARGET/$ARCH/usr/lib/libc++.so.2" "$OUT/$d/"
+    done
 done
 
 # --- 4. boot the QEMU target ------------------------------------------------------------------------------------------
+# mkqnximage builds the image; we start QEMU ourselves with user-mode networking (no root/bridge needed) and forward
+# host port $SSH_PORT to the guest's sshd.
 mkdir -p "$WORK/vm"; cd "$WORK/vm"
-mkqnximage --type=qemu --arch=$ARCH --ssh-ident="$SSH_KEY.pub" --run=-h
-IP=$(mkqnximage --getip)
-[ -n "$IP" ] || die "mkqnximage --getip returned nothing (see $WORK/vm/output/qemu.out)"
-SSH=(ssh -i "$SSH_KEY" -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null "root@$IP")
-"${SSH[@]}" "uname -a; rm -rf $TARGET_DIR; mkdir -p $TARGET_DIR"
+mkqnximage --type=qemu --arch=$ARCH --ssh-ident="$SSH_KEY.pub" --noprompt --build >"$WORK/mkqnximage.log" 2>&1
+ACCEL=(-cpu max); [ -w /dev/kvm ] && ACCEL=(-enable-kvm -cpu host)
+qemu-system-x86_64 -pidfile output/qemu.pid -nographic -serial "file:$WORK/vm/serial.log" -monitor none -smp 2 "${ACCEL[@]}" -m 1G \
+    -drive file=output/disk-qemu.vmdk,if=ide,id=drv0 \
+    -netdev "user,id=net0,hostfwd=tcp:127.0.0.1:$SSH_PORT-:22" -device virtio-net-pci,netdev=net0 \
+    -object rng-random,filename=/dev/urandom,id=rng0 -device virtio-rng-pci,rng=rng0 -kernel output/ifs.bin \
+    >qemu.out 2>&1 &
+trap 'kill "$(cat "$WORK/vm/output/qemu.pid" 2>/dev/null)" 2>/dev/null || true' EXIT
+SSHO=(-i "$SSH_KEY" -p "$SSH_PORT" -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o ConnectTimeout=10 -o LogLevel=ERROR)
+SSH=(ssh "${SSHO[@]}" root@127.0.0.1)
+for _ in $(seq 60); do "${SSH[@]}" true 2>/dev/null && break; sleep 5; done
+"${SSH[@]}" "uname -a; rm -rf $TARGET_DIR; mkdir -p $TARGET_DIR" | tee "$WORK/uname.txt"
 for v in stock patched; do
-    scp -r -i "$SSH_KEY" -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null "$WORK/out-$v" "root@$IP:$TARGET_DIR/$v"
+    scp -r -P "$SSH_PORT" -i "$SSH_KEY" -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR "$WORK/out-$v" "root@127.0.0.1:$TARGET_DIR/$v"
 done
 
 # --- 5. run ------------------------------------------------------------------------------------------------------------
@@ -107,8 +119,6 @@ for v in stock patched; do
     run_one "$v" real two_ctors
     run_one "$v" real normal_path
     run_one "$v" shim shim_main
-done | tee "$WORK/results.txt"
-
-cd "$WORK/vm" && mkqnximage --stop || true
+done 2>&1 | tee "$WORK/results.txt"
 echo "Results saved to $WORK/results.txt. Expected: stock two_ctors/shim_main HANG, everything else exit 0,"
 echo "patched normal_path prints allocator=scalable."

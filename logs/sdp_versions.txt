@@ -1,0 +1,7 @@
+cc: targets available in /home/box/qnx800/host/linux/x86_64/etc/qcc:
+	12.2.0,gcc_ntoaarch64le_gpp
+	12.2.0,gcc_ntoaarch64le_cxx
+SDP packages:
+Info: Calling p2 director: -listInstalledRoots -repository file:/home/box/.qnx/swupdate/dropins-repo -repository file:/home/box/.qnx/swupdate/server-cache/all-q2-repo-errorr0819_88d381_mail_grokbot_com-www_qnx_com_80_swcenter/ -profile com.qnx.qnx800_1
+com.qnx.qnx800/8.0.0.00141T202311271501L
+Info: Operation completed in 6 ms.

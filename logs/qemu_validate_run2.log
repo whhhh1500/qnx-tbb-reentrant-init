@@ -1,0 +1,995 @@
+QNX_HOST=/home/box/qnx800/host/linux/x86_64
+QNX_TARGET=/home/box/qnx800/target/qnx
+cc: targets available in /home/box/qnx800/host/linux/x86_64/etc/qcc:
+	12.2.0,gcc_ntoaarch64le_gpp
+	12.2.0,gcc_ntoaarch64le_cxx
+make: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB'
+make -j 1 -Cnto-x86_64-o -fMakefile clean
+make[1]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o'
+../common.mk:114: warning: overriding recipe for target 'install'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:79: warning: ignoring old recipe for target 'install'
+../common.mk:114: warning: overriding recipe for target 'check'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:136: warning: ignoring old recipe for target 'check'
+../common.mk:119: warning: overriding recipe for target 'clean'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:119: warning: ignoring old recipe for target 'clean'
+../common.mk:119: warning: overriding recipe for target 'iclean'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:122: warning: ignoring old recipe for target 'iclean'
+../common.mk:119: warning: overriding recipe for target 'spotless'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:119: warning: ignoring old recipe for target 'spotless'
+rm -rf build
+make[1]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o'
+make: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB'
+make: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB'
+make -j 4 -Cnto-x86_64-o -fMakefile install
+make[1]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o'
+../common.mk:114: warning: overriding recipe for target 'install'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:79: warning: ignoring old recipe for target 'install'
+../common.mk:114: warning: overriding recipe for target 'check'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:136: warning: ignoring old recipe for target 'check'
+../common.mk:119: warning: overriding recipe for target 'clean'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:119: warning: ignoring old recipe for target 'clean'
+../common.mk:119: warning: overriding recipe for target 'iclean'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:122: warning: ignoring old recipe for target 'iclean'
+../common.mk:119: warning: overriding recipe for target 'spotless'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:119: warning: ignoring old recipe for target 'spotless'
+-- using QNX_HOST /home/box/qnx800/host/linux/x86_64
+-- using QNX_TARGET /home/box/qnx800/target/qnx
+-- using QNX_HOST /home/box/qnx800/host/linux/x86_64
+-- using QNX_TARGET /home/box/qnx800/target/qnx
+-- The CXX compiler identification is QCC 12.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /home/box/qnx800/host/linux/x86_64/usr/bin/q++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Looking for getcontext
+-- Looking for getcontext - not found
+-- GNU Assembler version: 2.43  (2043)
+-- The C compiler identification is QCC 12.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /home/box/qnx800/host/linux/x86_64/usr/bin/qcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- HWLOC target HWLOC::hwloc_static doesn't exist. The tbbbind target cannot be created
+-- HWLOC target HWLOC::hwloc_2 doesn't exist. The tbbbind_2_0 target cannot be created
+-- HWLOC target HWLOC::hwloc_2_5 doesn't exist. The tbbbind_2_5 target cannot be created
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+
+
+-- Build files have been written to: /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build
+make[2]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make[2]: warning: -j4 forced in submake: resetting jobserver mode.
+/usr/bin/cmake -S/home/box/qnx-tbb-work/oneTBB-stock -B/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/bin/cmake -E cmake_progress_start /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/CMakeFiles /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build//CMakeFiles/progress.marks
+make  -f CMakeFiles/Makefile2 all
+make[3]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make  -f src/tbb/CMakeFiles/tbb.dir/build.make src/tbb/CMakeFiles/tbb.dir/depend
+make  -f src/tbbmalloc/CMakeFiles/tbbmalloc.dir/build.make src/tbbmalloc/CMakeFiles/tbbmalloc.dir/depend
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/box/qnx-tbb-work/oneTBB-stock /home/box/qnx-tbb-work/oneTBB-stock/src/tbb /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/DependInfo.cmake "--color="
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/box/qnx-tbb-work/oneTBB-stock /home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc/CMakeFiles/tbbmalloc.dir/DependInfo.cmake "--color="
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make  -f src/tbbmalloc/CMakeFiles/tbbmalloc.dir/build.make src/tbbmalloc/CMakeFiles/tbbmalloc.dir/build
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make  -f src/tbb/CMakeFiles/tbb.dir/build.make src/tbb/CMakeFiles/tbb.dir/build
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+[  6%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/backend.cpp.o
+[  6%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/backref.cpp.o
+[  6%] Building CXX object src/tbb/CMakeFiles/tbb.dir/address_waiter.cpp.o
+[  9%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/frontend.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBBMALLOC_BUILD -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -fno-rtti -fno-exceptions -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbbmalloc.dir/backend.cpp.o.d -Wp,-MT,src/tbbmalloc/CMakeFiles/tbbmalloc.dir/backend.cpp.o -Wp,-MF,CMakeFiles/tbbmalloc.dir/backend.cpp.o.d -o CMakeFiles/tbbmalloc.dir/backend.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc/backend.cpp
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/address_waiter.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/address_waiter.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/address_waiter.cpp.o.d -o CMakeFiles/tbb.dir/address_waiter.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/address_waiter.cpp
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBBMALLOC_BUILD -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -fno-rtti -fno-exceptions -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbbmalloc.dir/backref.cpp.o.d -Wp,-MT,src/tbbmalloc/CMakeFiles/tbbmalloc.dir/backref.cpp.o -Wp,-MF,CMakeFiles/tbbmalloc.dir/backref.cpp.o.d -o CMakeFiles/tbbmalloc.dir/backref.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc/backref.cpp
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBBMALLOC_BUILD -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -fno-rtti -fno-exceptions -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbbmalloc.dir/frontend.cpp.o.d -Wp,-MT,src/tbbmalloc/CMakeFiles/tbbmalloc.dir/frontend.cpp.o -Wp,-MF,CMakeFiles/tbbmalloc.dir/frontend.cpp.o.d -o CMakeFiles/tbbmalloc.dir/frontend.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc/frontend.cpp
+cc: warning - lang-c++ is deprecated
+cc: warning - lang-c++ is deprecated
+cc: warning - lang-c++ is deprecated
+cc: warning - lang-c++ is deprecated
+[ 11%] Building CXX object src/tbb/CMakeFiles/tbb.dir/allocator.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/allocator.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/allocator.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/allocator.cpp.o.d -o CMakeFiles/tbb.dir/allocator.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/allocator.cpp
+cc: warning - lang-c++ is deprecated
+[ 13%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/large_objects.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBBMALLOC_BUILD -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -fno-rtti -fno-exceptions -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbbmalloc.dir/large_objects.cpp.o.d -Wp,-MT,src/tbbmalloc/CMakeFiles/tbbmalloc.dir/large_objects.cpp.o -Wp,-MF,CMakeFiles/tbbmalloc.dir/large_objects.cpp.o.d -o CMakeFiles/tbbmalloc.dir/large_objects.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc/large_objects.cpp
+cc: warning - lang-c++ is deprecated
+[ 16%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/tbbmalloc.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBBMALLOC_BUILD -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -fno-rtti -fno-exceptions -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbbmalloc.dir/tbbmalloc.cpp.o.d -Wp,-MT,src/tbbmalloc/CMakeFiles/tbbmalloc.dir/tbbmalloc.cpp.o -Wp,-MF,CMakeFiles/tbbmalloc.dir/tbbmalloc.cpp.o.d -o CMakeFiles/tbbmalloc.dir/tbbmalloc.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc/tbbmalloc.cpp
+cc: warning - lang-c++ is deprecated
+[ 18%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/__/tbb/itt_notify.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBBMALLOC_BUILD -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -fno-rtti -fno-exceptions -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbbmalloc.dir/__/tbb/itt_notify.cpp.o.d -Wp,-MT,src/tbbmalloc/CMakeFiles/tbbmalloc.dir/__/tbb/itt_notify.cpp.o -Wp,-MF,CMakeFiles/tbbmalloc.dir/__/tbb/itt_notify.cpp.o.d -o CMakeFiles/tbbmalloc.dir/__/tbb/itt_notify.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/itt_notify.cpp
+cc: warning - lang-c++ is deprecated
+[ 20%] Building CXX object src/tbb/CMakeFiles/tbb.dir/arena.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/arena.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/arena.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/arena.cpp.o.d -o CMakeFiles/tbb.dir/arena.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/arena.cpp
+cc: warning - lang-c++ is deprecated
+[ 23%] Building CXX object src/tbb/CMakeFiles/tbb.dir/arena_slot.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/arena_slot.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/arena_slot.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/arena_slot.cpp.o.d -o CMakeFiles/tbb.dir/arena_slot.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/arena_slot.cpp
+cc: warning - lang-c++ is deprecated
+[ 25%] Building CXX object src/tbb/CMakeFiles/tbb.dir/concurrent_bounded_queue.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/concurrent_bounded_queue.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/concurrent_bounded_queue.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/concurrent_bounded_queue.cpp.o.d -o CMakeFiles/tbb.dir/concurrent_bounded_queue.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/concurrent_bounded_queue.cpp
+cc: warning - lang-c++ is deprecated
+[ 27%] Linking C shared library ../../qcc_12.2_cxx14_64_release/libtbbmalloc.so
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc && /usr/bin/cmake -E cmake_link_script CMakeFiles/tbbmalloc.dir/link.txt --verbose=1
+/home/box/qnx800/host/linux/x86_64/usr/bin/qcc -fPIC  -Vgcc_ntox86_64  -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -Wl,--version-script="/home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc/def/lin64-tbbmalloc.def" -Wl,-z,relro,-z,now,-z,noexecstack -Wno-stringop-overflow  -lgomp -shared -Wl,-soname,libtbbmalloc.so.2 -o ../../qcc_12.2_cxx14_64_release/libtbbmalloc.so.2.17 CMakeFiles/tbbmalloc.dir/backend.cpp.o CMakeFiles/tbbmalloc.dir/backref.cpp.o CMakeFiles/tbbmalloc.dir/frontend.cpp.o CMakeFiles/tbbmalloc.dir/large_objects.cpp.o CMakeFiles/tbbmalloc.dir/tbbmalloc.cpp.o CMakeFiles/tbbmalloc.dir/__/tbb/itt_notify.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc && /usr/bin/cmake -E cmake_symlink_library ../../qcc_12.2_cxx14_64_release/libtbbmalloc.so.2.17 ../../qcc_12.2_cxx14_64_release/libtbbmalloc.so.2 ../../qcc_12.2_cxx14_64_release/libtbbmalloc.so
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+[ 27%] Built target tbbmalloc
+make  -f src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/build.make src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/depend
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/box/qnx-tbb-work/oneTBB-stock /home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc_proxy /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/DependInfo.cmake "--color="
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make  -f src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/build.make src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/build
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+[ 30%] Building CXX object src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/function_replacement.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBBMALLOCPROXY_BUILD -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc_proxy/../../include -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbbmalloc_proxy.dir/function_replacement.cpp.o.d -Wp,-MT,src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/function_replacement.cpp.o -Wp,-MF,CMakeFiles/tbbmalloc_proxy.dir/function_replacement.cpp.o.d -o CMakeFiles/tbbmalloc_proxy.dir/function_replacement.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc_proxy/function_replacement.cpp
+cc: warning - lang-c++ is deprecated
+[ 32%] Building CXX object src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/proxy.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBBMALLOCPROXY_BUILD -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc_proxy/../../include -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbbmalloc_proxy.dir/proxy.cpp.o.d -Wp,-MT,src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/proxy.cpp.o -Wp,-MF,CMakeFiles/tbbmalloc_proxy.dir/proxy.cpp.o.d -o CMakeFiles/tbbmalloc_proxy.dir/proxy.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc_proxy/proxy.cpp
+cc: warning - lang-c++ is deprecated
+[ 34%] Building CXX object src/tbb/CMakeFiles/tbb.dir/dynamic_link.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/dynamic_link.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/dynamic_link.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/dynamic_link.cpp.o.d -o CMakeFiles/tbb.dir/dynamic_link.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/dynamic_link.cpp
+cc: warning - lang-c++ is deprecated
+[ 37%] Building CXX object src/tbb/CMakeFiles/tbb.dir/exception.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/exception.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/exception.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/exception.cpp.o.d -o CMakeFiles/tbb.dir/exception.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/exception.cpp
+cc: warning - lang-c++ is deprecated
+[ 39%] Building CXX object src/tbb/CMakeFiles/tbb.dir/governor.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/governor.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/governor.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/governor.cpp.o.d -o CMakeFiles/tbb.dir/governor.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/governor.cpp
+cc: warning - lang-c++ is deprecated
+[ 41%] Linking CXX shared library ../../qcc_12.2_cxx14_64_release/libtbbmalloc_proxy.so
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy && /usr/bin/cmake -E cmake_link_script CMakeFiles/tbbmalloc_proxy.dir/link.txt --verbose=1
+/home/box/qnx800/host/linux/x86_64/usr/bin/q++ -fPIC  -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -Wl,--version-script="/home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc_proxy/def/lin64-proxy.def" -Wl,-z,relro,-z,now,-z,noexecstack -Wno-stringop-overflow  -lgomp -shared -Wl,-soname,libtbbmalloc_proxy.so.2 -o ../../qcc_12.2_cxx14_64_release/libtbbmalloc_proxy.so.2.17 CMakeFiles/tbbmalloc_proxy.dir/function_replacement.cpp.o CMakeFiles/tbbmalloc_proxy.dir/proxy.cpp.o  -Wl,-rpath,/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/qcc_12.2_cxx14_64_release: ../../qcc_12.2_cxx14_64_release/libtbbmalloc.so.2.17
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy && /usr/bin/cmake -E cmake_symlink_library ../../qcc_12.2_cxx14_64_release/libtbbmalloc_proxy.so.2.17 ../../qcc_12.2_cxx14_64_release/libtbbmalloc_proxy.so.2 ../../qcc_12.2_cxx14_64_release/libtbbmalloc_proxy.so
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+[ 41%] Built target tbbmalloc_proxy
+[ 44%] Building CXX object src/tbb/CMakeFiles/tbb.dir/global_control.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/global_control.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/global_control.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/global_control.cpp.o.d -o CMakeFiles/tbb.dir/global_control.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/global_control.cpp
+cc: warning - lang-c++ is deprecated
+[ 46%] Building CXX object src/tbb/CMakeFiles/tbb.dir/itt_notify.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/itt_notify.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/itt_notify.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/itt_notify.cpp.o.d -o CMakeFiles/tbb.dir/itt_notify.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/itt_notify.cpp
+cc: warning - lang-c++ is deprecated
+[ 48%] Building CXX object src/tbb/CMakeFiles/tbb.dir/main.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/main.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/main.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/main.cpp.o.d -o CMakeFiles/tbb.dir/main.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/main.cpp
+cc: warning - lang-c++ is deprecated
+[ 51%] Building CXX object src/tbb/CMakeFiles/tbb.dir/market.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/market.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/market.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/market.cpp.o.d -o CMakeFiles/tbb.dir/market.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/market.cpp
+cc: warning - lang-c++ is deprecated
+[ 53%] Building CXX object src/tbb/CMakeFiles/tbb.dir/tcm_adaptor.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/tcm_adaptor.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/tcm_adaptor.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/tcm_adaptor.cpp.o.d -o CMakeFiles/tbb.dir/tcm_adaptor.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/tcm_adaptor.cpp
+cc: warning - lang-c++ is deprecated
+[ 55%] Building CXX object src/tbb/CMakeFiles/tbb.dir/misc.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/misc.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/misc.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/misc.cpp.o.d -o CMakeFiles/tbb.dir/misc.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/misc.cpp
+cc: warning - lang-c++ is deprecated
+[ 58%] Building CXX object src/tbb/CMakeFiles/tbb.dir/misc_ex.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/misc_ex.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/misc_ex.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/misc_ex.cpp.o.d -o CMakeFiles/tbb.dir/misc_ex.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/misc_ex.cpp
+cc: warning - lang-c++ is deprecated
+[ 60%] Building CXX object src/tbb/CMakeFiles/tbb.dir/observer_proxy.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/observer_proxy.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/observer_proxy.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/observer_proxy.cpp.o.d -o CMakeFiles/tbb.dir/observer_proxy.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/observer_proxy.cpp
+cc: warning - lang-c++ is deprecated
+[ 62%] Building CXX object src/tbb/CMakeFiles/tbb.dir/parallel_pipeline.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/parallel_pipeline.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/parallel_pipeline.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/parallel_pipeline.cpp.o.d -o CMakeFiles/tbb.dir/parallel_pipeline.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/parallel_pipeline.cpp
+cc: warning - lang-c++ is deprecated
+[ 65%] Building CXX object src/tbb/CMakeFiles/tbb.dir/private_server.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/private_server.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/private_server.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/private_server.cpp.o.d -o CMakeFiles/tbb.dir/private_server.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/private_server.cpp
+cc: warning - lang-c++ is deprecated
+[ 67%] Building CXX object src/tbb/CMakeFiles/tbb.dir/profiling.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/profiling.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/profiling.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/profiling.cpp.o.d -o CMakeFiles/tbb.dir/profiling.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/profiling.cpp
+cc: warning - lang-c++ is deprecated
+[ 69%] Building CXX object src/tbb/CMakeFiles/tbb.dir/rml_tbb.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/rml_tbb.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/rml_tbb.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/rml_tbb.cpp.o.d -o CMakeFiles/tbb.dir/rml_tbb.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/rml_tbb.cpp
+cc: warning - lang-c++ is deprecated
+[ 72%] Building CXX object src/tbb/CMakeFiles/tbb.dir/rtm_mutex.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/rtm_mutex.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/rtm_mutex.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/rtm_mutex.cpp.o.d -o CMakeFiles/tbb.dir/rtm_mutex.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/rtm_mutex.cpp
+cc: warning - lang-c++ is deprecated
+[ 74%] Building CXX object src/tbb/CMakeFiles/tbb.dir/rtm_rw_mutex.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/rtm_rw_mutex.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/rtm_rw_mutex.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/rtm_rw_mutex.cpp.o.d -o CMakeFiles/tbb.dir/rtm_rw_mutex.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/rtm_rw_mutex.cpp
+cc: warning - lang-c++ is deprecated
+[ 76%] Building CXX object src/tbb/CMakeFiles/tbb.dir/semaphore.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/semaphore.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/semaphore.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/semaphore.cpp.o.d -o CMakeFiles/tbb.dir/semaphore.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/semaphore.cpp
+cc: warning - lang-c++ is deprecated
+[ 79%] Building CXX object src/tbb/CMakeFiles/tbb.dir/small_object_pool.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/small_object_pool.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/small_object_pool.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/small_object_pool.cpp.o.d -o CMakeFiles/tbb.dir/small_object_pool.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/small_object_pool.cpp
+cc: warning - lang-c++ is deprecated
+[ 81%] Building CXX object src/tbb/CMakeFiles/tbb.dir/task.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/task.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/task.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/task.cpp.o.d -o CMakeFiles/tbb.dir/task.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/task.cpp
+cc: warning - lang-c++ is deprecated
+[ 83%] Building CXX object src/tbb/CMakeFiles/tbb.dir/task_dispatcher.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/task_dispatcher.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/task_dispatcher.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/task_dispatcher.cpp.o.d -o CMakeFiles/tbb.dir/task_dispatcher.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/task_dispatcher.cpp
+cc: warning - lang-c++ is deprecated
+[ 86%] Building CXX object src/tbb/CMakeFiles/tbb.dir/task_group_context.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/task_group_context.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/task_group_context.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/task_group_context.cpp.o.d -o CMakeFiles/tbb.dir/task_group_context.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/task_group_context.cpp
+cc: warning - lang-c++ is deprecated
+[ 88%] Building CXX object src/tbb/CMakeFiles/tbb.dir/thread_dispatcher.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/thread_dispatcher.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/thread_dispatcher.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/thread_dispatcher.cpp.o.d -o CMakeFiles/tbb.dir/thread_dispatcher.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/thread_dispatcher.cpp
+cc: warning - lang-c++ is deprecated
+[ 90%] Building CXX object src/tbb/CMakeFiles/tbb.dir/thread_request_serializer.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/thread_request_serializer.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/thread_request_serializer.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/thread_request_serializer.cpp.o.d -o CMakeFiles/tbb.dir/thread_request_serializer.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/thread_request_serializer.cpp
+cc: warning - lang-c++ is deprecated
+[ 93%] Building CXX object src/tbb/CMakeFiles/tbb.dir/threading_control.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/threading_control.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/threading_control.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/threading_control.cpp.o.d -o CMakeFiles/tbb.dir/threading_control.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/threading_control.cpp
+cc: warning - lang-c++ is deprecated
+[ 95%] Building CXX object src/tbb/CMakeFiles/tbb.dir/version.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/version.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/version.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/version.cpp.o.d -o CMakeFiles/tbb.dir/version.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/version.cpp
+cc: warning - lang-c++ is deprecated
+[ 97%] Building CXX object src/tbb/CMakeFiles/tbb.dir/queuing_rw_mutex.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-stock/= -ffile-prefix-map=../../../../../oneTBB-stock/= -Wp,-MD,CMakeFiles/tbb.dir/queuing_rw_mutex.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/queuing_rw_mutex.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/queuing_rw_mutex.cpp.o.d -o CMakeFiles/tbb.dir/queuing_rw_mutex.cpp.o -c /home/box/qnx-tbb-work/oneTBB-stock/src/tbb/queuing_rw_mutex.cpp
+cc: warning - lang-c++ is deprecated
+[100%] Linking CXX shared library ../../qcc_12.2_cxx14_64_release/libtbb.so
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /usr/bin/cmake -E cmake_link_script CMakeFiles/tbb.dir/link.txt --verbose=1
+/home/box/qnx800/host/linux/x86_64/usr/bin/q++ -fPIC  -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-stock/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -Wl,--version-script="/home/box/qnx-tbb-work/oneTBB-stock/src/tbb/def/lin64-tbb.def" -Wl,-z,relro,-z,now,-z,noexecstack -Wno-stringop-overflow  -lgomp -shared -Wl,-soname,libtbb.so.12 -o ../../qcc_12.2_cxx14_64_release/libtbb.so.12.17 CMakeFiles/tbb.dir/address_waiter.cpp.o CMakeFiles/tbb.dir/allocator.cpp.o CMakeFiles/tbb.dir/arena.cpp.o CMakeFiles/tbb.dir/arena_slot.cpp.o CMakeFiles/tbb.dir/concurrent_bounded_queue.cpp.o CMakeFiles/tbb.dir/dynamic_link.cpp.o CMakeFiles/tbb.dir/exception.cpp.o CMakeFiles/tbb.dir/governor.cpp.o CMakeFiles/tbb.dir/global_control.cpp.o CMakeFiles/tbb.dir/itt_notify.cpp.o CMakeFiles/tbb.dir/main.cpp.o CMakeFiles/tbb.dir/market.cpp.o CMakeFiles/tbb.dir/tcm_adaptor.cpp.o CMakeFiles/tbb.dir/misc.cpp.o CMakeFiles/tbb.dir/misc_ex.cpp.o CMakeFiles/tbb.dir/observer_proxy.cpp.o CMakeFiles/tbb.dir/parallel_pipeline.cpp.o CMakeFiles/tbb.dir/private_server.cpp.o CMakeFiles/tbb.dir/profiling.cpp.o CMakeFiles/tbb.dir/rml_tbb.cpp.o CMakeFiles/tbb.dir/rtm_mutex.cpp.o CMakeFiles/tbb.dir/rtm_rw_mutex.cpp.o CMakeFiles/tbb.dir/semaphore.cpp.o CMakeFiles/tbb.dir/small_object_pool.cpp.o CMakeFiles/tbb.dir/task.cpp.o CMakeFiles/tbb.dir/task_dispatcher.cpp.o CMakeFiles/tbb.dir/task_group_context.cpp.o CMakeFiles/tbb.dir/thread_dispatcher.cpp.o CMakeFiles/tbb.dir/thread_request_serializer.cpp.o CMakeFiles/tbb.dir/threading_control.cpp.o CMakeFiles/tbb.dir/version.cpp.o CMakeFiles/tbb.dir/queuing_rw_mutex.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /usr/bin/cmake -E cmake_symlink_library ../../qcc_12.2_cxx14_64_release/libtbb.so.12.17 ../../qcc_12.2_cxx14_64_release/libtbb.so.12 ../../qcc_12.2_cxx14_64_release/libtbb.so
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /usr/bin/cmake -DBINARY_DIR=/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build -DSOURCE_DIR=/home/box/qnx-tbb-work/oneTBB-stock -DBIN_PATH=/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/qcc_12.2_cxx14_64_release -DVARS_TEMPLATE=linux/env/vars.sh.in -DVARS_NAME=vars.sh -DTBB_INSTALL_VARS=OFF -DTBB_CMAKE_INSTALL_LIBDIR=x86_64/usr/local/lib -P /home/box/qnx-tbb-work/oneTBB-stock/integration/cmake/generate_vars.cmake
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+[100%] Built target tbb
+make[3]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+/usr/bin/cmake -E cmake_progress_start /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/CMakeFiles 0
+make[2]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+Installing...
+make[2]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make[2]: warning: -j4 forced in submake: resetting jobserver mode.
+/usr/bin/cmake -S/home/box/qnx-tbb-work/oneTBB-stock -B/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/bin/cmake -E cmake_progress_start /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/CMakeFiles /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build//CMakeFiles/progress.marks
+make  -f CMakeFiles/Makefile2 all
+make[3]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make  -f src/tbb/CMakeFiles/tbb.dir/build.make src/tbb/CMakeFiles/tbb.dir/depend
+make  -f src/tbbmalloc/CMakeFiles/tbbmalloc.dir/build.make src/tbbmalloc/CMakeFiles/tbbmalloc.dir/depend
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/box/qnx-tbb-work/oneTBB-stock /home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc/CMakeFiles/tbbmalloc.dir/DependInfo.cmake "--color="
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/box/qnx-tbb-work/oneTBB-stock /home/box/qnx-tbb-work/oneTBB-stock/src/tbb /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/DependInfo.cmake "--color="
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/address_waiter.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbbmalloc/CMakeFiles/tbbmalloc.dir/__/tbb/itt_notify.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc/CMakeFiles/tbbmalloc.dir/compiler_depend.internal".
+Dependencies file "src/tbbmalloc/CMakeFiles/tbbmalloc.dir/backend.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc/CMakeFiles/tbbmalloc.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/allocator.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbbmalloc/CMakeFiles/tbbmalloc.dir/backref.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc/CMakeFiles/tbbmalloc.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/arena.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbbmalloc/CMakeFiles/tbbmalloc.dir/frontend.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc/CMakeFiles/tbbmalloc.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/arena_slot.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbbmalloc/CMakeFiles/tbbmalloc.dir/large_objects.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc/CMakeFiles/tbbmalloc.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/concurrent_bounded_queue.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbbmalloc/CMakeFiles/tbbmalloc.dir/tbbmalloc.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc/CMakeFiles/tbbmalloc.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/dynamic_link.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/exception.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/global_control.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/governor.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/itt_notify.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/main.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/market.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/misc.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/misc_ex.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/observer_proxy.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Consolidate compiler generated dependencies of target tbbmalloc
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/parallel_pipeline.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/private_server.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+make  -f src/tbbmalloc/CMakeFiles/tbbmalloc.dir/build.make src/tbbmalloc/CMakeFiles/tbbmalloc.dir/build
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/profiling.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/queuing_rw_mutex.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/rml_tbb.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/rtm_mutex.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/rtm_rw_mutex.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/semaphore.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/small_object_pool.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/task.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/task_dispatcher.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make[4]: Nothing to be done for 'src/tbbmalloc/CMakeFiles/tbbmalloc.dir/build'.
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/task_group_context.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/tcm_adaptor.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/thread_dispatcher.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/thread_request_serializer.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/threading_control.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/version.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+[ 16%] Built target tbbmalloc
+make  -f src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/build.make src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/depend
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/box/qnx-tbb-work/oneTBB-stock /home/box/qnx-tbb-work/oneTBB-stock/src/tbbmalloc_proxy /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/DependInfo.cmake "--color="
+Dependencies file "src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/function_replacement.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/compiler_depend.internal".
+Dependencies file "src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/proxy.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/compiler_depend.internal".
+Consolidate compiler generated dependencies of target tbbmalloc_proxy
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make  -f src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/build.make src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/build
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make[4]: Nothing to be done for 'src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/build'.
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+[ 23%] Built target tbbmalloc_proxy
+Consolidate compiler generated dependencies of target tbb
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make  -f src/tbb/CMakeFiles/tbb.dir/build.make src/tbb/CMakeFiles/tbb.dir/build
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make[4]: Nothing to be done for 'src/tbb/CMakeFiles/tbb.dir/build'.
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+[100%] Built target tbb
+make[3]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+/usr/bin/cmake -E cmake_progress_start /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/CMakeFiles 0
+make  -f CMakeFiles/Makefile2 preinstall
+make[3]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make[3]: Nothing to be done for 'preinstall'.
+make[3]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+Install the project...
+/usr/bin/cmake -P cmake_install.cmake
+-- Install configuration: "Release"
+-- Installing: /home/box/qnx-tbb-work/stage-stock/x86_64/usr/local/lib/libtbb.so.12.17
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/x86_64/usr/local/lib/libtbb.so.12
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/x86_64/usr/local/lib/libtbb.so
+-- Installing: /home/box/qnx-tbb-work/stage-stock/x86_64/usr/local/lib/pkgconfig/tbb.pc
+-- Installing: /home/box/qnx-tbb-work/stage-stock/x86_64/usr/local/lib/libtbbmalloc.so.2.17
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/x86_64/usr/local/lib/libtbbmalloc.so.2
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/x86_64/usr/local/lib/libtbbmalloc.so
+-- Installing: /home/box/qnx-tbb-work/stage-stock/x86_64/usr/local/lib/libtbbmalloc_proxy.so.2.17
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/x86_64/usr/local/lib/libtbbmalloc_proxy.so.2
+-- Set non-toolchain portion of runtime path of "/home/box/qnx-tbb-work/stage-stock/x86_64/usr/local/lib/libtbbmalloc_proxy.so.2.17" to ""
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/x86_64/usr/local/lib/libtbbmalloc_proxy.so
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/tick_count.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/cache_aligned_allocator.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/flow_graph_abstractions.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/task_scheduler_observer.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/task_group.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/parallel_scan.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/spin_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/parallel_reduce.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/blocked_nd_range.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/parallel_for_each.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/parallel_for.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/blocked_rangeNd.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/flow_graph.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/concurrent_set.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/blocked_range2d.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/global_control.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/spin_rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/queuing_rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/task_arena.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/partitioner.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/queuing_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/concurrent_queue.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/blocked_range.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/parallel_sort.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/blocked_range3d.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/concurrent_hash_map.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/concurrent_map.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/null_rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/info.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/tbbmalloc_proxy.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/version.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/memory_pool.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/combinable.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/enumerable_thread_specific.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/profiling.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/concurrent_priority_queue.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/scalable_allocator.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/parallel_pipeline.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/concurrent_vector.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/task.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/collaborative_call_once.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/null_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/concurrent_unordered_map.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/concurrent_unordered_set.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/concurrent_lru_cache.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/parallel_invoke.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/tbb.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/tbb/tbb_allocator.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/tick_count.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/cache_aligned_allocator.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/flow_graph_abstractions.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/task_scheduler_observer.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/task_group.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/parallel_scan.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/spin_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/parallel_reduce.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/blocked_nd_range.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/parallel_for_each.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/parallel_for.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/blocked_rangeNd.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/flow_graph.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/concurrent_set.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/blocked_range2d.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/global_control.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/spin_rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/queuing_rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/task_arena.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/partitioner.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/queuing_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/concurrent_queue.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/blocked_range.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/parallel_sort.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/blocked_range3d.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/concurrent_hash_map.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/concurrent_map.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/null_rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/info.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/tbbmalloc_proxy.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/version.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/memory_pool.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/combinable.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/enumerable_thread_specific.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/profiling.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_flow_graph_node_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_task.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_flow_graph_tagged_buffer_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_pipeline_filters_deduction.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_flow_graph_nodes_deduction.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_namespace_injection.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_allocator_traits.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_pipeline_filters.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_flow_graph_node_set_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_config.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_range_common.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_hash_compare.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_exception.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_rtm_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_utils.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_mutex_common.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_task_handle.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_flow_graph_cache_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_segment_table.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_string_resource.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_flow_graph_trace_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_concurrent_skip_list.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_concurrent_queue_base.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_waitable_atomic.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_export.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_assert.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_aligned_space.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_node_handle.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_rtm_rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_flow_graph_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_intrusive_list_node.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_attach.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_scoped_lock.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_flow_graph_body_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_template_helpers.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_machine.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_containers_helpers.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_flow_graph_indexer_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_flow_graph_join_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_flow_graph_types_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_flow_graph_item_buffer_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_concurrent_unordered_base.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_aggregator.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/detail/_small_object_pool.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/concurrent_priority_queue.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/scalable_allocator.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/parallel_pipeline.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/concurrent_vector.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/task.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/collaborative_call_once.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/null_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/concurrent_unordered_map.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/concurrent_unordered_set.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/concurrent_lru_cache.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/parallel_invoke.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb/tbb_allocator.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/usr/local/include/oneapi/tbb.h
+-- Installing: /home/box/qnx-tbb-work/stage-stock/x86_64/usr/local/lib/cmake/TBB/TBBTargets.cmake
+-- Installing: /home/box/qnx-tbb-work/stage-stock/x86_64/usr/local/lib/cmake/TBB/TBBTargets-release.cmake
+-- Installing: /home/box/qnx-tbb-work/stage-stock/x86_64/usr/local/lib/cmake/TBB/TBBConfig.cmake
+-- Installing: /home/box/qnx-tbb-work/stage-stock/x86_64/usr/local/lib/cmake/TBB/TBBConfigVersion.cmake
+-- Up-to-date: /home/box/qnx-tbb-work/stage-stock/share/doc/TBB/README.md
+make[2]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+Done.
+make[1]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o'
+make: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB'
+make: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB'
+make -j 1 -Cnto-x86_64-o -fMakefile clean
+make[1]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o'
+../common.mk:114: warning: overriding recipe for target 'install'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:79: warning: ignoring old recipe for target 'install'
+../common.mk:114: warning: overriding recipe for target 'check'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:136: warning: ignoring old recipe for target 'check'
+../common.mk:119: warning: overriding recipe for target 'clean'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:119: warning: ignoring old recipe for target 'clean'
+../common.mk:119: warning: overriding recipe for target 'iclean'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:122: warning: ignoring old recipe for target 'iclean'
+../common.mk:119: warning: overriding recipe for target 'spotless'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:119: warning: ignoring old recipe for target 'spotless'
+rm -rf build
+make[1]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o'
+make: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB'
+make: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB'
+make -j 4 -Cnto-x86_64-o -fMakefile install
+make[1]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o'
+../common.mk:114: warning: overriding recipe for target 'install'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:79: warning: ignoring old recipe for target 'install'
+../common.mk:114: warning: overriding recipe for target 'check'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:136: warning: ignoring old recipe for target 'check'
+../common.mk:119: warning: overriding recipe for target 'clean'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:119: warning: ignoring old recipe for target 'clean'
+../common.mk:119: warning: overriding recipe for target 'iclean'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:122: warning: ignoring old recipe for target 'iclean'
+../common.mk:119: warning: overriding recipe for target 'spotless'
+/home/box/qnx800/target/qnx/usr/include/mk/qtargets.mk:119: warning: ignoring old recipe for target 'spotless'
+Patch already applied: 0001-allocator-reentrant-safe-init.patch
+-- using QNX_HOST /home/box/qnx800/host/linux/x86_64
+-- using QNX_TARGET /home/box/qnx800/target/qnx
+-- using QNX_HOST /home/box/qnx800/host/linux/x86_64
+-- using QNX_TARGET /home/box/qnx800/target/qnx
+-- The CXX compiler identification is QCC 12.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /home/box/qnx800/host/linux/x86_64/usr/bin/q++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Looking for getcontext
+-- Looking for getcontext - not found
+-- GNU Assembler version: 2.43  (2043)
+-- The C compiler identification is QCC 12.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /home/box/qnx800/host/linux/x86_64/usr/bin/qcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- HWLOC target HWLOC::hwloc_static doesn't exist. The tbbbind target cannot be created
+-- HWLOC target HWLOC::hwloc_2 doesn't exist. The tbbbind_2_0 target cannot be created
+-- HWLOC target HWLOC::hwloc_2_5 doesn't exist. The tbbbind_2_5 target cannot be created
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+
+
+-- Build files have been written to: /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build
+make[2]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make[2]: warning: -j4 forced in submake: resetting jobserver mode.
+/usr/bin/cmake -S/home/box/qnx-tbb-work/oneTBB-patched -B/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/bin/cmake -E cmake_progress_start /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/CMakeFiles /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build//CMakeFiles/progress.marks
+make  -f CMakeFiles/Makefile2 all
+make[3]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make  -f src/tbb/CMakeFiles/tbb.dir/build.make src/tbb/CMakeFiles/tbb.dir/depend
+make  -f src/tbbmalloc/CMakeFiles/tbbmalloc.dir/build.make src/tbbmalloc/CMakeFiles/tbbmalloc.dir/depend
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/box/qnx-tbb-work/oneTBB-patched /home/box/qnx-tbb-work/oneTBB-patched/src/tbb /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/DependInfo.cmake "--color="
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/box/qnx-tbb-work/oneTBB-patched /home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc/CMakeFiles/tbbmalloc.dir/DependInfo.cmake "--color="
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make  -f src/tbbmalloc/CMakeFiles/tbbmalloc.dir/build.make src/tbbmalloc/CMakeFiles/tbbmalloc.dir/build
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make  -f src/tbb/CMakeFiles/tbb.dir/build.make src/tbb/CMakeFiles/tbb.dir/build
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+[  2%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/backend.cpp.o
+[  4%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/backref.cpp.o
+[  6%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/frontend.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBBMALLOC_BUILD -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -fno-rtti -fno-exceptions -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbbmalloc.dir/backend.cpp.o.d -Wp,-MT,src/tbbmalloc/CMakeFiles/tbbmalloc.dir/backend.cpp.o -Wp,-MF,CMakeFiles/tbbmalloc.dir/backend.cpp.o.d -o CMakeFiles/tbbmalloc.dir/backend.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc/backend.cpp
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBBMALLOC_BUILD -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -fno-rtti -fno-exceptions -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbbmalloc.dir/backref.cpp.o.d -Wp,-MT,src/tbbmalloc/CMakeFiles/tbbmalloc.dir/backref.cpp.o -Wp,-MF,CMakeFiles/tbbmalloc.dir/backref.cpp.o.d -o CMakeFiles/tbbmalloc.dir/backref.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc/backref.cpp
+[  9%] Building CXX object src/tbb/CMakeFiles/tbb.dir/address_waiter.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBBMALLOC_BUILD -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -fno-rtti -fno-exceptions -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbbmalloc.dir/frontend.cpp.o.d -Wp,-MT,src/tbbmalloc/CMakeFiles/tbbmalloc.dir/frontend.cpp.o -Wp,-MF,CMakeFiles/tbbmalloc.dir/frontend.cpp.o.d -o CMakeFiles/tbbmalloc.dir/frontend.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc/frontend.cpp
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/address_waiter.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/address_waiter.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/address_waiter.cpp.o.d -o CMakeFiles/tbb.dir/address_waiter.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/address_waiter.cpp
+cc: warning - lang-c++ is deprecated
+cc: warning - lang-c++ is deprecated
+cc: warning - lang-c++ is deprecated
+cc: warning - lang-c++ is deprecated
+[ 11%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/large_objects.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBBMALLOC_BUILD -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -fno-rtti -fno-exceptions -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbbmalloc.dir/large_objects.cpp.o.d -Wp,-MT,src/tbbmalloc/CMakeFiles/tbbmalloc.dir/large_objects.cpp.o -Wp,-MF,CMakeFiles/tbbmalloc.dir/large_objects.cpp.o.d -o CMakeFiles/tbbmalloc.dir/large_objects.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc/large_objects.cpp
+cc: warning - lang-c++ is deprecated
+[ 13%] Building CXX object src/tbb/CMakeFiles/tbb.dir/allocator.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/allocator.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/allocator.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/allocator.cpp.o.d -o CMakeFiles/tbb.dir/allocator.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/allocator.cpp
+cc: warning - lang-c++ is deprecated
+[ 16%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/tbbmalloc.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBBMALLOC_BUILD -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -fno-rtti -fno-exceptions -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbbmalloc.dir/tbbmalloc.cpp.o.d -Wp,-MT,src/tbbmalloc/CMakeFiles/tbbmalloc.dir/tbbmalloc.cpp.o -Wp,-MF,CMakeFiles/tbbmalloc.dir/tbbmalloc.cpp.o.d -o CMakeFiles/tbbmalloc.dir/tbbmalloc.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc/tbbmalloc.cpp
+cc: warning - lang-c++ is deprecated
+[ 18%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/__/tbb/itt_notify.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBBMALLOC_BUILD -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -fno-rtti -fno-exceptions -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbbmalloc.dir/__/tbb/itt_notify.cpp.o.d -Wp,-MT,src/tbbmalloc/CMakeFiles/tbbmalloc.dir/__/tbb/itt_notify.cpp.o -Wp,-MF,CMakeFiles/tbbmalloc.dir/__/tbb/itt_notify.cpp.o.d -o CMakeFiles/tbbmalloc.dir/__/tbb/itt_notify.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/itt_notify.cpp
+cc: warning - lang-c++ is deprecated
+[ 20%] Building CXX object src/tbb/CMakeFiles/tbb.dir/arena.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/arena.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/arena.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/arena.cpp.o.d -o CMakeFiles/tbb.dir/arena.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/arena.cpp
+cc: warning - lang-c++ is deprecated
+[ 23%] Building CXX object src/tbb/CMakeFiles/tbb.dir/arena_slot.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/arena_slot.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/arena_slot.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/arena_slot.cpp.o.d -o CMakeFiles/tbb.dir/arena_slot.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/arena_slot.cpp
+cc: warning - lang-c++ is deprecated
+[ 25%] Building CXX object src/tbb/CMakeFiles/tbb.dir/concurrent_bounded_queue.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/concurrent_bounded_queue.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/concurrent_bounded_queue.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/concurrent_bounded_queue.cpp.o.d -o CMakeFiles/tbb.dir/concurrent_bounded_queue.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/concurrent_bounded_queue.cpp
+cc: warning - lang-c++ is deprecated
+[ 27%] Linking C shared library ../../qcc_12.2_cxx14_64_release/libtbbmalloc.so
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc && /usr/bin/cmake -E cmake_link_script CMakeFiles/tbbmalloc.dir/link.txt --verbose=1
+/home/box/qnx800/host/linux/x86_64/usr/bin/qcc -fPIC  -Vgcc_ntox86_64  -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -Wl,--version-script="/home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc/def/lin64-tbbmalloc.def" -Wl,-z,relro,-z,now,-z,noexecstack -Wno-stringop-overflow  -lgomp -shared -Wl,-soname,libtbbmalloc.so.2 -o ../../qcc_12.2_cxx14_64_release/libtbbmalloc.so.2.17 CMakeFiles/tbbmalloc.dir/backend.cpp.o CMakeFiles/tbbmalloc.dir/backref.cpp.o CMakeFiles/tbbmalloc.dir/frontend.cpp.o CMakeFiles/tbbmalloc.dir/large_objects.cpp.o CMakeFiles/tbbmalloc.dir/tbbmalloc.cpp.o CMakeFiles/tbbmalloc.dir/__/tbb/itt_notify.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc && /usr/bin/cmake -E cmake_symlink_library ../../qcc_12.2_cxx14_64_release/libtbbmalloc.so.2.17 ../../qcc_12.2_cxx14_64_release/libtbbmalloc.so.2 ../../qcc_12.2_cxx14_64_release/libtbbmalloc.so
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+[ 27%] Built target tbbmalloc
+[ 30%] Building CXX object src/tbb/CMakeFiles/tbb.dir/dynamic_link.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/dynamic_link.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/dynamic_link.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/dynamic_link.cpp.o.d -o CMakeFiles/tbb.dir/dynamic_link.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/dynamic_link.cpp
+cc: warning - lang-c++ is deprecated
+[ 32%] Building CXX object src/tbb/CMakeFiles/tbb.dir/governor.cpp.o
+[ 34%] Building CXX object src/tbb/CMakeFiles/tbb.dir/exception.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/governor.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/governor.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/governor.cpp.o.d -o CMakeFiles/tbb.dir/governor.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/governor.cpp
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/exception.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/exception.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/exception.cpp.o.d -o CMakeFiles/tbb.dir/exception.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/exception.cpp
+cc: warning - lang-c++ is deprecated
+cc: warning - lang-c++ is deprecated
+[ 37%] Building CXX object src/tbb/CMakeFiles/tbb.dir/global_control.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/global_control.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/global_control.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/global_control.cpp.o.d -o CMakeFiles/tbb.dir/global_control.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/global_control.cpp
+cc: warning - lang-c++ is deprecated
+[ 39%] Building CXX object src/tbb/CMakeFiles/tbb.dir/itt_notify.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/itt_notify.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/itt_notify.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/itt_notify.cpp.o.d -o CMakeFiles/tbb.dir/itt_notify.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/itt_notify.cpp
+cc: warning - lang-c++ is deprecated
+[ 41%] Building CXX object src/tbb/CMakeFiles/tbb.dir/main.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/main.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/main.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/main.cpp.o.d -o CMakeFiles/tbb.dir/main.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/main.cpp
+cc: warning - lang-c++ is deprecated
+[ 44%] Building CXX object src/tbb/CMakeFiles/tbb.dir/market.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/market.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/market.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/market.cpp.o.d -o CMakeFiles/tbb.dir/market.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/market.cpp
+cc: warning - lang-c++ is deprecated
+[ 46%] Building CXX object src/tbb/CMakeFiles/tbb.dir/tcm_adaptor.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/tcm_adaptor.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/tcm_adaptor.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/tcm_adaptor.cpp.o.d -o CMakeFiles/tbb.dir/tcm_adaptor.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/tcm_adaptor.cpp
+cc: warning - lang-c++ is deprecated
+[ 48%] Building CXX object src/tbb/CMakeFiles/tbb.dir/misc.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/misc.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/misc.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/misc.cpp.o.d -o CMakeFiles/tbb.dir/misc.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/misc.cpp
+cc: warning - lang-c++ is deprecated
+[ 51%] Building CXX object src/tbb/CMakeFiles/tbb.dir/misc_ex.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/misc_ex.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/misc_ex.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/misc_ex.cpp.o.d -o CMakeFiles/tbb.dir/misc_ex.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/misc_ex.cpp
+cc: warning - lang-c++ is deprecated
+[ 53%] Building CXX object src/tbb/CMakeFiles/tbb.dir/observer_proxy.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/observer_proxy.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/observer_proxy.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/observer_proxy.cpp.o.d -o CMakeFiles/tbb.dir/observer_proxy.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/observer_proxy.cpp
+cc: warning - lang-c++ is deprecated
+[ 55%] Building CXX object src/tbb/CMakeFiles/tbb.dir/parallel_pipeline.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/parallel_pipeline.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/parallel_pipeline.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/parallel_pipeline.cpp.o.d -o CMakeFiles/tbb.dir/parallel_pipeline.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/parallel_pipeline.cpp
+cc: warning - lang-c++ is deprecated
+[ 58%] Building CXX object src/tbb/CMakeFiles/tbb.dir/private_server.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/private_server.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/private_server.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/private_server.cpp.o.d -o CMakeFiles/tbb.dir/private_server.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/private_server.cpp
+cc: warning - lang-c++ is deprecated
+[ 60%] Building CXX object src/tbb/CMakeFiles/tbb.dir/profiling.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/profiling.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/profiling.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/profiling.cpp.o.d -o CMakeFiles/tbb.dir/profiling.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/profiling.cpp
+cc: warning - lang-c++ is deprecated
+[ 62%] Building CXX object src/tbb/CMakeFiles/tbb.dir/rml_tbb.cpp.o
+[ 65%] Building CXX object src/tbb/CMakeFiles/tbb.dir/rtm_mutex.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/rml_tbb.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/rml_tbb.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/rml_tbb.cpp.o.d -o CMakeFiles/tbb.dir/rml_tbb.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/rml_tbb.cpp
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/rtm_mutex.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/rtm_mutex.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/rtm_mutex.cpp.o.d -o CMakeFiles/tbb.dir/rtm_mutex.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/rtm_mutex.cpp
+cc: warning - lang-c++ is deprecated
+cc: warning - lang-c++ is deprecated
+[ 67%] Building CXX object src/tbb/CMakeFiles/tbb.dir/rtm_rw_mutex.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/rtm_rw_mutex.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/rtm_rw_mutex.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/rtm_rw_mutex.cpp.o.d -o CMakeFiles/tbb.dir/rtm_rw_mutex.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/rtm_rw_mutex.cpp
+cc: warning - lang-c++ is deprecated
+[ 69%] Building CXX object src/tbb/CMakeFiles/tbb.dir/semaphore.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/semaphore.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/semaphore.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/semaphore.cpp.o.d -o CMakeFiles/tbb.dir/semaphore.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/semaphore.cpp
+cc: warning - lang-c++ is deprecated
+[ 72%] Building CXX object src/tbb/CMakeFiles/tbb.dir/small_object_pool.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/small_object_pool.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/small_object_pool.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/small_object_pool.cpp.o.d -o CMakeFiles/tbb.dir/small_object_pool.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/small_object_pool.cpp
+cc: warning - lang-c++ is deprecated
+[ 74%] Building CXX object src/tbb/CMakeFiles/tbb.dir/task.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/task.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/task.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/task.cpp.o.d -o CMakeFiles/tbb.dir/task.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/task.cpp
+cc: warning - lang-c++ is deprecated
+[ 76%] Building CXX object src/tbb/CMakeFiles/tbb.dir/task_dispatcher.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/task_dispatcher.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/task_dispatcher.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/task_dispatcher.cpp.o.d -o CMakeFiles/tbb.dir/task_dispatcher.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/task_dispatcher.cpp
+cc: warning - lang-c++ is deprecated
+[ 79%] Building CXX object src/tbb/CMakeFiles/tbb.dir/task_group_context.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/task_group_context.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/task_group_context.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/task_group_context.cpp.o.d -o CMakeFiles/tbb.dir/task_group_context.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/task_group_context.cpp
+cc: warning - lang-c++ is deprecated
+[ 81%] Building CXX object src/tbb/CMakeFiles/tbb.dir/thread_dispatcher.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/thread_dispatcher.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/thread_dispatcher.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/thread_dispatcher.cpp.o.d -o CMakeFiles/tbb.dir/thread_dispatcher.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/thread_dispatcher.cpp
+cc: warning - lang-c++ is deprecated
+[ 83%] Building CXX object src/tbb/CMakeFiles/tbb.dir/thread_request_serializer.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/thread_request_serializer.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/thread_request_serializer.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/thread_request_serializer.cpp.o.d -o CMakeFiles/tbb.dir/thread_request_serializer.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/thread_request_serializer.cpp
+cc: warning - lang-c++ is deprecated
+make  -f src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/build.make src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/depend
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/box/qnx-tbb-work/oneTBB-patched /home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc_proxy /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/DependInfo.cmake "--color="
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make  -f src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/build.make src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/build
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+[ 86%] Building CXX object src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/function_replacement.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBBMALLOCPROXY_BUILD -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc_proxy/../../include -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbbmalloc_proxy.dir/function_replacement.cpp.o.d -Wp,-MT,src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/function_replacement.cpp.o -Wp,-MF,CMakeFiles/tbbmalloc_proxy.dir/function_replacement.cpp.o.d -o CMakeFiles/tbbmalloc_proxy.dir/function_replacement.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc_proxy/function_replacement.cpp
+cc: warning - lang-c++ is deprecated
+[ 88%] Building CXX object src/tbb/CMakeFiles/tbb.dir/threading_control.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/threading_control.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/threading_control.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/threading_control.cpp.o.d -o CMakeFiles/tbb.dir/threading_control.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/threading_control.cpp
+cc: warning - lang-c++ is deprecated
+[ 90%] Building CXX object src/tbb/CMakeFiles/tbb.dir/version.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/version.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/version.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/version.cpp.o.d -o CMakeFiles/tbb.dir/version.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/version.cpp
+cc: warning - lang-c++ is deprecated
+[ 93%] Building CXX object src/tbb/CMakeFiles/tbb.dir/queuing_rw_mutex.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBB_BUILD -D__TBB_RESUMABLE_TASKS_USE_THREADS=1 -D__TBB_SKIP_DEPENDENCY_SIGNATURE_VERIFICATION=1 -D__TBB_USE_ITT_NOTIFY -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbb.dir/queuing_rw_mutex.cpp.o.d -Wp,-MT,src/tbb/CMakeFiles/tbb.dir/queuing_rw_mutex.cpp.o -Wp,-MF,CMakeFiles/tbb.dir/queuing_rw_mutex.cpp.o.d -o CMakeFiles/tbb.dir/queuing_rw_mutex.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbb/queuing_rw_mutex.cpp
+cc: warning - lang-c++ is deprecated
+[ 95%] Building CXX object src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/proxy.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy && /home/box/qnx800/host/linux/x86_64/usr/bin/q++ -lang-c++ -D__TBBMALLOCPROXY_BUILD -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc_proxy/../../include -I/home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc/../../include -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -std=c++14 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -flifetime-dse=1 -Wall -Wextra -Werror -Wfatal-errors -fcf-protection=full -fstack-clash-protection -D__TBB_GNU_ASM_VERSION=2043 -mrtm -mwaitpkg -fno-strict-overflow -fno-delete-null-pointer-checks -fwrapv -Wformat -Wformat-security -Werror=format-security -fstack-protector-strong -D_FORTIFY_SOURCE=2 -ffile-prefix-map=/home/box/qnx-tbb-work/oneTBB-patched/= -ffile-prefix-map=../../../../../oneTBB-patched/= -Wp,-MD,CMakeFiles/tbbmalloc_proxy.dir/proxy.cpp.o.d -Wp,-MT,src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/proxy.cpp.o -Wp,-MF,CMakeFiles/tbbmalloc_proxy.dir/proxy.cpp.o.d -o CMakeFiles/tbbmalloc_proxy.dir/proxy.cpp.o -c /home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc_proxy/proxy.cpp
+cc: warning - lang-c++ is deprecated
+[ 97%] Linking CXX shared library ../../qcc_12.2_cxx14_64_release/libtbbmalloc_proxy.so
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy && /usr/bin/cmake -E cmake_link_script CMakeFiles/tbbmalloc_proxy.dir/link.txt --verbose=1
+/home/box/qnx800/host/linux/x86_64/usr/bin/q++ -fPIC  -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -Wl,--version-script="/home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc_proxy/def/lin64-proxy.def" -Wl,-z,relro,-z,now,-z,noexecstack -Wno-stringop-overflow  -lgomp -shared -Wl,-soname,libtbbmalloc_proxy.so.2 -o ../../qcc_12.2_cxx14_64_release/libtbbmalloc_proxy.so.2.17 CMakeFiles/tbbmalloc_proxy.dir/function_replacement.cpp.o CMakeFiles/tbbmalloc_proxy.dir/proxy.cpp.o  -Wl,-rpath,/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/qcc_12.2_cxx14_64_release: ../../qcc_12.2_cxx14_64_release/libtbbmalloc.so.2.17
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy && /usr/bin/cmake -E cmake_symlink_library ../../qcc_12.2_cxx14_64_release/libtbbmalloc_proxy.so.2.17 ../../qcc_12.2_cxx14_64_release/libtbbmalloc_proxy.so.2 ../../qcc_12.2_cxx14_64_release/libtbbmalloc_proxy.so
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+[ 97%] Built target tbbmalloc_proxy
+[100%] Linking CXX shared library ../../qcc_12.2_cxx14_64_release/libtbb.so
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /usr/bin/cmake -E cmake_link_script CMakeFiles/tbb.dir/link.txt --verbose=1
+/home/box/qnx800/host/linux/x86_64/usr/bin/q++ -fPIC  -Vgcc_ntox86_64 -std=gnu++11 -w -DNDEBUG -D_QNX_SOURCE -I/home/box/qnx-tbb-work/stage-patched/usr/local/include -I/home/box/qnx800/target/qnx/usr/local/include -O3 -DNDEBUG -O3 -DNDEBUG -Wl,--version-script="/home/box/qnx-tbb-work/oneTBB-patched/src/tbb/def/lin64-tbb.def" -Wl,-z,relro,-z,now,-z,noexecstack -Wno-stringop-overflow  -lgomp -shared -Wl,-soname,libtbb.so.12 -o ../../qcc_12.2_cxx14_64_release/libtbb.so.12.17 CMakeFiles/tbb.dir/address_waiter.cpp.o CMakeFiles/tbb.dir/allocator.cpp.o CMakeFiles/tbb.dir/arena.cpp.o CMakeFiles/tbb.dir/arena_slot.cpp.o CMakeFiles/tbb.dir/concurrent_bounded_queue.cpp.o CMakeFiles/tbb.dir/dynamic_link.cpp.o CMakeFiles/tbb.dir/exception.cpp.o CMakeFiles/tbb.dir/governor.cpp.o CMakeFiles/tbb.dir/global_control.cpp.o CMakeFiles/tbb.dir/itt_notify.cpp.o CMakeFiles/tbb.dir/main.cpp.o CMakeFiles/tbb.dir/market.cpp.o CMakeFiles/tbb.dir/tcm_adaptor.cpp.o CMakeFiles/tbb.dir/misc.cpp.o CMakeFiles/tbb.dir/misc_ex.cpp.o CMakeFiles/tbb.dir/observer_proxy.cpp.o CMakeFiles/tbb.dir/parallel_pipeline.cpp.o CMakeFiles/tbb.dir/private_server.cpp.o CMakeFiles/tbb.dir/profiling.cpp.o CMakeFiles/tbb.dir/rml_tbb.cpp.o CMakeFiles/tbb.dir/rtm_mutex.cpp.o CMakeFiles/tbb.dir/rtm_rw_mutex.cpp.o CMakeFiles/tbb.dir/semaphore.cpp.o CMakeFiles/tbb.dir/small_object_pool.cpp.o CMakeFiles/tbb.dir/task.cpp.o CMakeFiles/tbb.dir/task_dispatcher.cpp.o CMakeFiles/tbb.dir/task_group_context.cpp.o CMakeFiles/tbb.dir/thread_dispatcher.cpp.o CMakeFiles/tbb.dir/thread_request_serializer.cpp.o CMakeFiles/tbb.dir/threading_control.cpp.o CMakeFiles/tbb.dir/version.cpp.o CMakeFiles/tbb.dir/queuing_rw_mutex.cpp.o
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /usr/bin/cmake -E cmake_symlink_library ../../qcc_12.2_cxx14_64_release/libtbb.so.12.17 ../../qcc_12.2_cxx14_64_release/libtbb.so.12 ../../qcc_12.2_cxx14_64_release/libtbb.so
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb && /usr/bin/cmake -DBINARY_DIR=/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build -DSOURCE_DIR=/home/box/qnx-tbb-work/oneTBB-patched -DBIN_PATH=/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/qcc_12.2_cxx14_64_release -DVARS_TEMPLATE=linux/env/vars.sh.in -DVARS_NAME=vars.sh -DTBB_INSTALL_VARS=OFF -DTBB_CMAKE_INSTALL_LIBDIR=x86_64/usr/local/lib -P /home/box/qnx-tbb-work/oneTBB-patched/integration/cmake/generate_vars.cmake
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+[100%] Built target tbb
+make[3]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+/usr/bin/cmake -E cmake_progress_start /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/CMakeFiles 0
+make[2]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+Installing...
+make[2]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make[2]: warning: -j4 forced in submake: resetting jobserver mode.
+/usr/bin/cmake -S/home/box/qnx-tbb-work/oneTBB-patched -B/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/bin/cmake -E cmake_progress_start /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/CMakeFiles /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build//CMakeFiles/progress.marks
+make  -f CMakeFiles/Makefile2 all
+make[3]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make  -f src/tbb/CMakeFiles/tbb.dir/build.make src/tbb/CMakeFiles/tbb.dir/depend
+make  -f src/tbbmalloc/CMakeFiles/tbbmalloc.dir/build.make src/tbbmalloc/CMakeFiles/tbbmalloc.dir/depend
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/box/qnx-tbb-work/oneTBB-patched /home/box/qnx-tbb-work/oneTBB-patched/src/tbb /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/DependInfo.cmake "--color="
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/box/qnx-tbb-work/oneTBB-patched /home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc/CMakeFiles/tbbmalloc.dir/DependInfo.cmake "--color="
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/address_waiter.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbbmalloc/CMakeFiles/tbbmalloc.dir/__/tbb/itt_notify.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc/CMakeFiles/tbbmalloc.dir/compiler_depend.internal".
+Dependencies file "src/tbbmalloc/CMakeFiles/tbbmalloc.dir/backend.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc/CMakeFiles/tbbmalloc.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/allocator.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbbmalloc/CMakeFiles/tbbmalloc.dir/backref.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc/CMakeFiles/tbbmalloc.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/arena.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbbmalloc/CMakeFiles/tbbmalloc.dir/frontend.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc/CMakeFiles/tbbmalloc.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/arena_slot.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbbmalloc/CMakeFiles/tbbmalloc.dir/large_objects.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc/CMakeFiles/tbbmalloc.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/concurrent_bounded_queue.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbbmalloc/CMakeFiles/tbbmalloc.dir/tbbmalloc.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc/CMakeFiles/tbbmalloc.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/dynamic_link.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/exception.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/global_control.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/governor.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/itt_notify.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/main.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/market.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/misc.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/misc_ex.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/observer_proxy.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Consolidate compiler generated dependencies of target tbbmalloc
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/parallel_pipeline.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/private_server.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+make  -f src/tbbmalloc/CMakeFiles/tbbmalloc.dir/build.make src/tbbmalloc/CMakeFiles/tbbmalloc.dir/build
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/profiling.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/queuing_rw_mutex.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/rml_tbb.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/rtm_mutex.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/rtm_rw_mutex.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/semaphore.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/small_object_pool.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/task.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/task_dispatcher.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/task_group_context.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make[4]: Nothing to be done for 'src/tbbmalloc/CMakeFiles/tbbmalloc.dir/build'.
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/tcm_adaptor.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/thread_dispatcher.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/thread_request_serializer.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/threading_control.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+Dependencies file "src/tbb/CMakeFiles/tbb.dir/version.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbb/CMakeFiles/tbb.dir/compiler_depend.internal".
+[ 16%] Built target tbbmalloc
+make  -f src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/build.make src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/depend
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+cd /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/box/qnx-tbb-work/oneTBB-patched /home/box/qnx-tbb-work/oneTBB-patched/src/tbbmalloc_proxy /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/DependInfo.cmake "--color="
+Dependencies file "src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/function_replacement.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/compiler_depend.internal".
+Dependencies file "src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/proxy.cpp.o.d" is newer than depends file "/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/compiler_depend.internal".
+Consolidate compiler generated dependencies of target tbbmalloc_proxy
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make  -f src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/build.make src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/build
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make[4]: Nothing to be done for 'src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/build'.
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+[ 23%] Built target tbbmalloc_proxy
+Consolidate compiler generated dependencies of target tbb
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make  -f src/tbb/CMakeFiles/tbb.dir/build.make src/tbb/CMakeFiles/tbb.dir/build
+make[4]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make[4]: Nothing to be done for 'src/tbb/CMakeFiles/tbb.dir/build'.
+make[4]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+[100%] Built target tbb
+make[3]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+/usr/bin/cmake -E cmake_progress_start /home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build/CMakeFiles 0
+make  -f CMakeFiles/Makefile2 preinstall
+make[3]: Entering directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+make[3]: Nothing to be done for 'preinstall'.
+make[3]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+Install the project...
+/usr/bin/cmake -P cmake_install.cmake
+-- Install configuration: "Release"
+-- Installing: /home/box/qnx-tbb-work/stage-patched/x86_64/usr/local/lib/libtbb.so.12.17
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/x86_64/usr/local/lib/libtbb.so.12
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/x86_64/usr/local/lib/libtbb.so
+-- Installing: /home/box/qnx-tbb-work/stage-patched/x86_64/usr/local/lib/pkgconfig/tbb.pc
+-- Installing: /home/box/qnx-tbb-work/stage-patched/x86_64/usr/local/lib/libtbbmalloc.so.2.17
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/x86_64/usr/local/lib/libtbbmalloc.so.2
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/x86_64/usr/local/lib/libtbbmalloc.so
+-- Installing: /home/box/qnx-tbb-work/stage-patched/x86_64/usr/local/lib/libtbbmalloc_proxy.so.2.17
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/x86_64/usr/local/lib/libtbbmalloc_proxy.so.2
+-- Set non-toolchain portion of runtime path of "/home/box/qnx-tbb-work/stage-patched/x86_64/usr/local/lib/libtbbmalloc_proxy.so.2.17" to ""
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/x86_64/usr/local/lib/libtbbmalloc_proxy.so
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/tick_count.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/cache_aligned_allocator.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/flow_graph_abstractions.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/task_scheduler_observer.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/task_group.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/parallel_scan.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/spin_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/parallel_reduce.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/blocked_nd_range.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/parallel_for_each.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/parallel_for.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/blocked_rangeNd.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/flow_graph.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/concurrent_set.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/blocked_range2d.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/global_control.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/spin_rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/queuing_rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/task_arena.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/partitioner.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/queuing_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/concurrent_queue.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/blocked_range.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/parallel_sort.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/blocked_range3d.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/concurrent_hash_map.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/concurrent_map.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/null_rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/info.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/tbbmalloc_proxy.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/version.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/memory_pool.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/combinable.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/enumerable_thread_specific.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/profiling.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/concurrent_priority_queue.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/scalable_allocator.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/parallel_pipeline.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/concurrent_vector.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/task.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/collaborative_call_once.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/null_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/concurrent_unordered_map.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/concurrent_unordered_set.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/concurrent_lru_cache.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/parallel_invoke.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/tbb.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/tbb/tbb_allocator.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/tick_count.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/cache_aligned_allocator.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/flow_graph_abstractions.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/task_scheduler_observer.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/task_group.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/parallel_scan.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/spin_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/parallel_reduce.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/blocked_nd_range.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/parallel_for_each.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/parallel_for.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/blocked_rangeNd.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/flow_graph.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/concurrent_set.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/blocked_range2d.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/global_control.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/spin_rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/queuing_rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/task_arena.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/partitioner.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/queuing_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/concurrent_queue.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/blocked_range.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/parallel_sort.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/blocked_range3d.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/concurrent_hash_map.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/concurrent_map.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/null_rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/info.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/tbbmalloc_proxy.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/version.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/memory_pool.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/combinable.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/enumerable_thread_specific.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/profiling.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_flow_graph_node_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_task.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_flow_graph_tagged_buffer_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_pipeline_filters_deduction.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_flow_graph_nodes_deduction.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_namespace_injection.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_allocator_traits.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_pipeline_filters.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_flow_graph_node_set_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_config.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_range_common.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_hash_compare.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_exception.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_rtm_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_utils.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_mutex_common.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_task_handle.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_flow_graph_cache_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_segment_table.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_string_resource.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_flow_graph_trace_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_concurrent_skip_list.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_concurrent_queue_base.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_waitable_atomic.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_export.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_assert.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_aligned_space.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_node_handle.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_rtm_rw_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_flow_graph_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_intrusive_list_node.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_attach.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_scoped_lock.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_flow_graph_body_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_template_helpers.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_machine.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_containers_helpers.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_flow_graph_indexer_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_flow_graph_join_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_flow_graph_types_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_flow_graph_item_buffer_impl.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_concurrent_unordered_base.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_aggregator.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/detail/_small_object_pool.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/concurrent_priority_queue.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/scalable_allocator.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/parallel_pipeline.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/concurrent_vector.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/task.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/collaborative_call_once.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/null_mutex.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/concurrent_unordered_map.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/concurrent_unordered_set.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/concurrent_lru_cache.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/parallel_invoke.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb/tbb_allocator.h
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/usr/local/include/oneapi/tbb.h
+-- Installing: /home/box/qnx-tbb-work/stage-patched/x86_64/usr/local/lib/cmake/TBB/TBBTargets.cmake
+-- Installing: /home/box/qnx-tbb-work/stage-patched/x86_64/usr/local/lib/cmake/TBB/TBBTargets-release.cmake
+-- Installing: /home/box/qnx-tbb-work/stage-patched/x86_64/usr/local/lib/cmake/TBB/TBBConfig.cmake
+-- Installing: /home/box/qnx-tbb-work/stage-patched/x86_64/usr/local/lib/cmake/TBB/TBBConfigVersion.cmake
+-- Up-to-date: /home/box/qnx-tbb-work/stage-patched/share/doc/TBB/README.md
+make[2]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o/build'
+Done.
+make[1]: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB/nto-x86_64-o'
+make: Leaving directory '/home/box/qnx-tbb-work/build-files/ports/oneTBB'
+QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+librepro2: constructor allocates through TBB
+RESULT stock/two_ctors: HANG (no exit within 20s)
+allocator=scalable
+RESULT stock/normal_path: exit 0
+shim: constructor inside dlopen, allocating through TBB
+RESULT stock/shim_main: HANG (no exit within 20s)
+librepro2: constructor allocates through TBB
+librepro2: constructor done
+librepro1: constructor allocates through TBB
+librepro1: constructor done
+main: reached (1 2)
+RESULT patched/two_ctors: exit 0
+allocator=scalable
+RESULT patched/normal_path: exit 0
+shim: constructor inside dlopen, allocating through TBB
+shim: constructor allocation returned
+main: OK, allocator=malloc
+RESULT patched/shim_main: exit 0
+Results saved to /home/box/qnx-tbb-work/results.txt. Expected: stock two_ctors/shim_main HANG, everything else exit 0,
+patched normal_path prints allocator=scalable.

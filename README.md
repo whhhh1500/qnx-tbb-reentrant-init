@@ -62,7 +62,7 @@ same result as today's workaround, but automatic, limited to the processes that 
 | `repro/two_ctors.cpp` | The #344 scenario (two libraries allocate in constructors, real `libtbbmalloc`), for QNX |
 | `repro/normal_path.cpp` | No re-entry: checks that the scalable allocator is still selected |
 | `qnx-ports/` | Integration drafts for `qnx-ports/build-files` and `qnx-ports/oneTBB` ([details](qnx-ports/README.md)) |
-| `scripts/qemu_validate.sh` | Stock vs. patched run on a QNX 8.0 x86_64 QEMU target (unverified, needs SDP 8.0) |
+| `scripts/qemu_validate.sh` | Stock vs. patched run on a QNX 8.0 x86_64 QEMU target (verified on SDP 8.0, results in `logs/`) |
 
 ## Reproduce on Linux
 
@@ -101,14 +101,18 @@ Host: Linux x86_64, GCC 14.2.0 (Debian 14.2.0-19), Release builds. Re-run on 202
 `repro/two_ctors.cpp` exits 0 on Linux with both stock and patched builds, as expected: glibc runs the two
 constructors one after the other, outside TBB's `dlopen`. It is the program that should hang on QNX.
 
-**Pending QEMU validation.** None of the following has been run yet, because the QNX SDP 8.0 toolchain is not
-installed on the build machine:
+**QNX 8.0 QEMU validation (2026-12-03, verified).** Host: Debian 13, QNX SDP 8.0 (`com.qnx.qnx800` 8.0.0.00141, qcc 12.2.0),
+qemu-system-x86_64 10.0 (TCG, no KVM), `mkqnximage --type=qemu --arch=x86_64` (QNX 8.0.0 x86pc). Built with the
+`qnx-ports/build-files/ports/oneTBB` recipe on `qnx-ports/oneTBB` @ `qnx-v2022.3.0-rc1`, stock (`APPLY_PATCHES=FALSE`) and
+patched, run via `scripts/qemu_validate.sh` (20 s hang timeout). Raw output: `logs/qemu_validate_run2.log`, `logs/qemu_results.txt`.
 
-- cross-compiling the patched port with qcc through `qnx-ports/build-files/ports/oneTBB`;
-- stock vs. patched `two_ctors`, `shim_main` and `normal_path` on a QNX 8.0 x86_64 QEMU target
-  (`scripts/qemu_validate.sh`; expected: stock HANG, patched exit 0);
-- the oneTBB test suite on the QNX target;
-- the reporter's original setup (aarch64le, Raspberry Pi 4, OpenUSD).
+| Program on QNX 8.0 x86_64 | stock oneTBB | patched oneTBB |
+|---|---|---|
+| `two_ctors` (the #344 scenario: two libraries allocate via TBB in constructors, real `libtbbmalloc`) | **HANG** (never reaches `main`) | exit 0, `main: reached` |
+| `normal_path` (no re-entry) | exit 0, `allocator=scalable` | exit 0, `allocator=scalable` |
+| `shim_main` (fake `libtbbmalloc.so.2` whose constructor allocates) | **HANG** | exit 0, `allocator=malloc` |
+
+Not yet done: the oneTBB test suite on the target, aarch64le, and the reporter's original setup (Raspberry Pi 4, OpenUSD).
 
 ## Related work (originality check, 2026-12-03)
 

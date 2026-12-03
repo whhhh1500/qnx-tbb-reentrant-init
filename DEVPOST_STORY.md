@@ -56,7 +56,7 @@ Measured on Linux x86_64, GCC 14.2, Release builds:
 - Without re-entry, patched TBB still selects the **scalable** allocator (`libtbbmalloc`).
 - Upstream master 3006bfc714: stock **hangs**; patched **exits 0**; upstream ctest `test_allocators`,
   `test_tbb_header`, `test_malloc_compliance`: **3/3 passed**.
-- QNX 8.0 QEMU x86_64: [pending: stock two_ctors / shim_main result, patched result, oneTBB tests on target].
+- QNX 8.0 QEMU x86_64 (SDP 8.0, mkqnximage): stock `two_ctors` and `shim_main` **hang**; patched both **exit 0** (`allocator=malloc` for the shim); `normal_path` keeps `allocator=scalable` in both. [pending: oneTBB tests on target].
 
 ## Challenges
 
