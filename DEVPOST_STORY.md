@@ -109,7 +109,7 @@ C++, oneTBB, QNX SDP 8.0 (qcc/q++), QNX build-files (recursive make + CMake), mk
 - Upstream project: https://github.com/uxlfoundation/oneTBB (QNX port: https://github.com/qnx-ports/oneTBB)
 - Issue: https://github.com/qnx-ports/build-files/issues/344
 - Pull requests: https://github.com/uxlfoundation/oneTBB/pull/2306 and https://github.com/qnx-ports/oneTBB/pull/1
-- Demo video: [YouTube URL, under 3 minutes]
+- Demo video: https://youtu.be/FMfLT9ZHNzM
 
 ## Submission form notes
 
