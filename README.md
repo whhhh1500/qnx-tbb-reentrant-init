@@ -87,6 +87,26 @@ sh repro/run.sh b-fix/gnu_*_release              # prints main: OK, allocator=ma
 `run.sh` uses a 10 s timeout and takes `TBB_INC=<include dir>` when the headers are not in
 `oneTBB-qnx-v2022.3.0-rc1/include`.
 
+## Build and run on QNX 8.0
+
+- QNX version: SDP 8.0 (`com.qnx.qnx800` 8.0.0.00141), non-commercial license. Target: QNX 8.0 x86_64 in QEMU
+  (`mkqnximage --type=qemu --arch=x86_64`, `qemu-system-x86_64`). Toolchain: `qcc`/`q++` 12.2.0 (`-Vgcc_ntox86_64`).
+- Host: Linux x86_64 with `cmake`, `git`, `patch`, `qemu-system-x86` and an ssh key pair (`~/.ssh/qnxvm_ed25519` by default).
+
+```sh
+. ~/qnx800/qnxsdp-env.sh
+scripts/qemu_validate.sh [workdir]
+```
+
+The script clones `qnx-ports/build-files` and `qnx-ports/oneTBB` (`qnx-v2022.3.0-rc1`), applies the build-files change from
+`qnx-ports/build-files/`, builds oneTBB twice (stock with `APPLY_PATCHES=FALSE`, patched), cross-compiles the programs in
+`repro/`, boots the QNX image with user-mode networking, copies both builds to the target over ssh and runs them with a
+20 s hang timeout. `logs/qemu_validate_run2.log` is the output of a full run.
+
+Pull requests: [uxlfoundation/oneTBB#2306](https://github.com/uxlfoundation/oneTBB/pull/2306),
+[qnx-ports/oneTBB#1](https://github.com/qnx-ports/oneTBB/pull/1); reproduction and results also posted on
+[qnx-ports/build-files#344](https://github.com/qnx-ports/build-files/issues/344#issuecomment-7366225669).
+
 ## Test results
 
 Host: Linux x86_64, GCC 14.2.0 (Debian 14.2.0-19), Release builds. Re-run on 2026-12-03; the patched qnx-ports build was also rebuilt from a clean clone with the commands above.

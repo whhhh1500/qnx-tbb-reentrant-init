@@ -4,8 +4,6 @@
 **Project name:** Unfreezing oneTBB on QNX 8.0
 **Tagline:** A re-entrancy-safe allocator start-up for oneTBB, so QNX programs that load TBB from library constructors start instead of hanging before `main()`.
 
-> Draft. Placeholders in [brackets] are filled in after QEMU validation. Do not publish numbers that were not measured.
-
 ## Inspiration
 
 oneTBB is the threading layer under a lot of C++ that people want on QNX: OpenUSD and OpenCV, for example.
@@ -26,11 +24,12 @@ The project fixes the deadlock in oneTBB itself and packages the fix for the QNX
   re-entry still use `libtbbmalloc`.
 - **A reproducer that runs anywhere:** a fake `libtbbmalloc.so.2` whose constructor allocates through TBB recreates
   the QNX loader behaviour on plain Linux, so the bug and the fix can be tested in CI without QNX hardware.
-- **Port integration:** a ready change for `qnx-ports/build-files/ports/oneTBB` that applies the patch during the
-  normal `make install`, plus the same change as a commit for `qnx-ports/oneTBB` and a rebase on upstream
-  `uxlfoundation/oneTBB` master.
-- **A QEMU validation script** that builds stock and patched TBB with the QNX toolchain and runs both on a QNX 8.0
-  x86_64 QEMU target.
+- **Port integration:** a change for `qnx-ports/build-files/ports/oneTBB` that applies the patch during the
+  normal `make install`, plus the same fix as pull requests to `qnx-ports/oneTBB` and upstream `uxlfoundation/oneTBB`.
+- **A regression test** for upstream (`test_allocator_reentrant_init`, Linux): it loads a stand-in `libtbbmalloc`
+  whose constructor allocates through TBB. Without the fix it times out; with it, it passes.
+- **A QEMU validation script** (`scripts/qemu_validate.sh`) that builds stock and patched TBB with the QNX toolchain
+  and runs both on a QNX 8.0 x86_64 QEMU target.
 
 ## How I built it
 
@@ -48,15 +47,30 @@ The project fixes the deadlock in oneTBB itself and packages the fix for the QNX
 5. Studied how build-files ports carry source patches (glib, cairo) and wrote the oneTBB recipe change in the same
    style, with an idempotent patch step and an opt-out switch.
 
-## Results so far
+## Results
 
-Measured on Linux x86_64, GCC 14.2, Release builds:
+QNX 8.0 on x86_64 under QEMU (QNX SDP 8.0.0.00141, qcc 12.2.0, `mkqnximage`, `qemu-system-x86_64` without KVM), built
+with the `qnx-ports/build-files/ports/oneTBB` recipe on `qnx-ports/oneTBB` `qnx-v2022.3.0-rc1`:
 
-- QNX port branch `qnx-v2022.3.0-rc1`: stock **hangs** (10 s timeout); patched **exits 0**, no allocator mismatch.
-- Without re-entry, patched TBB still selects the **scalable** allocator (`libtbbmalloc`).
-- Upstream master 3006bfc714: stock **hangs**; patched **exits 0**; upstream ctest `test_allocators`,
-  `test_tbb_header`, `test_malloc_compliance`: **3/3 passed**.
-- QNX 8.0 QEMU x86_64 (SDP 8.0, mkqnximage): stock `two_ctors` and `shim_main` **hang**; patched both **exit 0** (`allocator=malloc` for the shim); `normal_path` keeps `allocator=scalable` in both. [pending: oneTBB tests on target].
+| Program | stock oneTBB | patched oneTBB |
+|---|---|---|
+| `two_ctors`: two libraries allocate through TBB in constructors, real `libtbbmalloc` (the #344 scenario) | **hangs** before `main` | exit 0 |
+| `shim_main`: stand-in `libtbbmalloc` with an allocating constructor | **hangs** | exit 0, `allocator=malloc` |
+| `normal_path`: no re-entry | exit 0, `allocator=scalable` | exit 0, `allocator=scalable` |
+
+Raw output is in `logs/`. On Linux x86_64 (GCC 14.2) the same reproducer hangs on both the QNX port branch and upstream
+master 3006bfc714 and exits 0 when patched; upstream `test_allocators`, `test_tbb_header`, `test_malloc_compliance`
+and the new `test_allocator_reentrant_init` pass (Release; Debug for the allocator, dynamic-link and malloc tests).
+
+**Not done:** the oneTBB test suite on the QNX target, aarch64le, and the reporter's original OpenUSD setup on a
+Raspberry Pi 4.
+
+## Pull requests and issue
+
+- uxlfoundation/oneTBB#2306: https://github.com/uxlfoundation/oneTBB/pull/2306 (fix and regression test)
+- qnx-ports/oneTBB#1: https://github.com/qnx-ports/oneTBB/pull/1 (same fix on `qnx-v2022.3.0-rc1`)
+- qnx-ports/build-files#344: https://github.com/qnx-ports/build-files/issues/344#issuecomment-7366225669
+  (reproduction and QEMU results)
 
 ## Challenges
 
@@ -64,7 +78,8 @@ Measured on Linux x86_64, GCC 14.2, Release builds:
   run constructors inside `dlopen`. The fix has to work with both, without changing the loader.
 - Falling back to `malloc` only for the nested call is not enough. If the outer call then switches to `libtbbmalloc`,
   blocks from the nested call would later be freed by the wrong allocator. The shim checks for exactly that.
-- Getting a QNX SDP 8.0 toolchain and QEMU target set up for validation.
+- Getting a QNX SDP 8.0 toolchain and QEMU target running on a headless box without KVM: the stock image has no
+  libgomp, libc++ or libgcc_s, so the validation script copies them to the target next to the test programs.
 
 ## Accomplishments
 
@@ -79,18 +94,26 @@ how the qnx-ports build-files recipes wrap CMake projects.
 
 ## What's next
 
-- Finish validation on QNX 8.0 QEMU (x86_64), then aarch64le.
-- Open the pull requests to `qnx-ports/build-files` (or `qnx-ports/oneTBB`) and upstream `uxlfoundation/oneTBB`, with
-  the shim reproducer as a regression test.
+- Get the pull requests reviewed and merged, then drop the patch step from build-files.
+- Run the oneTBB test suite on QNX 8.0, and repeat the check on aarch64le.
 - Follow-up: pick the allocator before calling `dlopen` (for example an `RTLD_NOLOAD` probe), so even processes that
   re-enter can keep `libtbbmalloc`.
 
 ## Built with
 
-C++, oneTBB, QNX SDP 8.0 (qcc/q++), QNX build-files (recursive make + CMake), QEMU, GCC, CMake, Ninja, CTest.
+C++, oneTBB, QNX SDP 8.0 (qcc/q++), QNX build-files (recursive make + CMake), mkqnximage, QEMU, GCC, CMake, CTest.
 
 ## Links
 
-- Code: [public repository URL, created for the submission]
+- Code: https://github.com/whhhh1500/qnx-tbb-reentrant-init
+- Upstream project: https://github.com/uxlfoundation/oneTBB (QNX port: https://github.com/qnx-ports/oneTBB)
 - Issue: https://github.com/qnx-ports/build-files/issues/344
+- Pull requests: https://github.com/uxlfoundation/oneTBB/pull/2306 and https://github.com/qnx-ports/oneTBB/pull/1
 - Demo video: [YouTube URL, under 3 minutes]
+
+## Submission form notes
+
+- Category: Open-Source Contribution & Ports.
+- Evidence of QNX use: `scripts/qemu_validate.sh` (qcc build with the QNX ports recipe, boot in QEMU, run on target),
+  `logs/qemu_validate_run2.log`, `logs/qemu_results.txt`, `qnx-ports/` (build-files change), and the demo video.
+- Project dates: the repository was created on 2026-12-01, inside the submission period; it is not a fork.
